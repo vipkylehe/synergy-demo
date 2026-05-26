@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Venue Hire — Synergy Sports Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">SYNERGY<span>.</span></a>
+      <div class="nav__links">
+        <a href="index.html" class="nav__link">Home</a>
+        <a href="about.html" class="nav__link">About Us</a>
+        <a href="programs.html" class="nav__link">Programs</a>
+        <a href="venue-hire.html" class="nav__link active">Venue Hire</a>
+        <a href="shop.html" class="nav__link">Shop</a>
+        <a href="news.html" class="nav__link">News</a>
+        <a href="contact.html" class="nav__link">Contact</a>
+      </div>
+      <div class="nav__actions">
+        <a href="cart.html" class="nav__cart"><i class="fas fa-shopping-bag"></i><span class="nav__cart-badge">2</span></a>
+        <a href="login.html" class="btn btn--primary btn--sm">Login</a>
+      </div>
+      <button class="nav__hamburger"><span></span></button>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <h1>Venue Hire</h1>
+    <p>Book courts and event spaces across our facilities</p>
+    <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Venue Hire</span></div>
+  </section>
+
+  <!-- VENUES -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-header__tag">Our Venues</span>
+        <h2>Find Your Perfect Space</h2>
+        <p>Multiple indoor facilities available for sport, events, and community gatherings.</p>
+      </div>
+      <div class="grid grid--3">
+        <div class="card">
+          <img class="card__img" src="https://prodcdn.sporty.co.nz/cms/27282/1455018/1455667/4dfc66c0-29c4-435e-b9f3-ddf3c77acc5b_wo.jpg" alt="44 Portage">
+          <div class="card__body">
+            <h3 class="card__title">44 Portage Road — Main Stadium</h3>
+            <p class="card__text">2 Basketball/Volleyball courts • 6 TT tables • 6 Pickleball courts • 2 Badminton courts • Event room • Classroom</p>
+            <div style="margin-top:12px;">
+              <a href="venue-booking.html" class="btn btn--primary btn--sm">Book Now</a>
+              <a href="#pricing" class="btn btn--ghost btn--sm">View Pricing</a>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <img class="card__img" src="https://prodcdn.sporty.co.nz/cms/27282/1455018/1455667/ce5a3294-2ba6-4bc4-9782-5280dc28be56_wo.jpg" alt="38 Portage">
+          <div class="card__body">
+            <h3 class="card__title">38 Portage Road — Badminton Hall</h3>
+            <p class="card__text">5 competition-grade badminton courts with professional lighting and sprung wooden floors.</p>
+            <div style="margin-top:12px;">
+              <a href="venue-booking.html" class="btn btn--primary btn--sm">Book Now</a>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <img class="card__img" src="https://prodcdn.sporty.co.nz/cms/27282/1455018/1455667/ab6b031e-dd5b-4b5d-8056-94f99d14e23b_wo.png" alt="36 Portage">
+          <div class="card__body">
+            <h3 class="card__title">36 Portage Road — Volleyball Hall</h3>
+            <p class="card__text">Full volleyball court with multi-purpose community space. Suitable for competitions and social games.</p>
+            <div style="margin-top:12px;">
+              <a href="venue-booking.html" class="btn btn--primary btn--sm">Book Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section id="pricing" class="section section--alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-header__tag">Pricing</span>
+        <h2>Venue Hire Rates</h2>
+        <p>Community members enjoy $5–$10 off per hour. <a href="shop.html" style="color:var(--secondary);">Get a membership →</a></p>
+      </div>
+      <div style="max-width:900px;margin:0 auto;">
+        <table class="pricing-table">
+          <thead>
+            <tr><th>Court / Space</th><th>Off-Peak (Mon-Fri 10am-4pm)</th><th>Peak (all other times)</th><th>Member Price</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Basketball Half Court</td><td>$35/hr</td><td>$45/hr</td><td class="discount">$25–$35/hr</td></tr>
+            <tr><td>Basketball Full Court</td><td>$60/hr</td><td>$70/hr</td><td class="discount">$50–$60/hr</td></tr>
+            <tr><td>Badminton Court</td><td>$15/hr</td><td>$23/hr</td><td class="discount">$10–$18/hr</td></tr>
+            <tr><td>Volleyball Full Court</td><td>$60/hr</td><td>$70/hr</td><td class="discount">$50–$60/hr</td></tr>
+            <tr><td>Table Tennis Table</td><td>$11/hr</td><td>$16/hr</td><td class="discount">$6–$11/hr</td></tr>
+            <tr><td>Pickleball Court</td><td>$15/hr</td><td>$20/hr</td><td class="discount">$10–$15/hr</td></tr>
+            <tr><td>Event Room</td><td>$20/hr</td><td>$30/hr</td><td class="discount">$15–$25/hr</td></tr>
+            <tr><td>Basketball Entry (casual)</td><td colspan="2" style="text-align:center;">$8 per person</td><td class="discount">10-pass $60</td></tr>
+          </tbody>
+        </table>
+        <p style="text-align:center;margin-top:16px;font-size:13px;color:var(--text-muted);">All prices include GST. Minimum 1-hour booking. Cancellation: 24hrs notice for full refund.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" style="text-align:center;">
+    <div class="container">
+      <h2 style="margin-bottom:12px;">Ready to Book?</h2>
+      <p style="color:var(--text-light);margin-bottom:24px;">View real-time availability and secure your court in minutes.</p>
+      <a href="venue-booking.html" class="btn btn--primary btn--lg">Open Booking Calendar</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div><div class="footer__brand">SYNERGY<span>.</span></div><p class="footer__desc">West Auckland's premier multi-sports centre.</p><p class="footer__desc"><i class="fas fa-map-marker-alt"></i> 44 Portage Road, New Lynn<br><i class="fas fa-phone"></i> 09-392 0008</p></div>
+        <div><h4>Quick Links</h4><a href="programs.html" class="footer__link">Programs</a><a href="venue-hire.html" class="footer__link">Venue Hire</a><a href="shop.html" class="footer__link">Shop</a><a href="contact.html" class="footer__link">Contact</a></div>
+        <div><h4>Programs</h4><a href="programs.html" class="footer__link">Afterschool Basketball</a><a href="programs.html" class="footer__link">Junior Badminton</a><a href="programs.html" class="footer__link">Holiday Camps</a></div>
+        <div><h4>Opening Hours</h4><p class="footer__desc">Mon–Sun 10am–10pm</p><div class="footer__social" style="margin-top:12px;"><a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-youtube"></i></a></div></div>
+      </div>
+      <div class="footer__bottom"><span>&copy; 2026 Synergy Sports Hub.</span><div style="display:flex;gap:16px;"><a href="#" class="footer__link">Terms</a><a href="#" class="footer__link">Privacy</a></div></div>
+    </div>
+  </footer>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

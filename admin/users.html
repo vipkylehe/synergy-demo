@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manage Users — Admin — Synergy Sports Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav__inner">
+      <a href="../index.html" class="nav__logo">SYNERGY<span>.</span> <small style="font-size:11px;color:var(--secondary);font-weight:600;vertical-align:middle;">ADMIN</small></a>
+      <div class="nav__links"></div>
+      <div class="nav__actions"><span style="font-size:13px;color:var(--text-light);margin-right:12px;">Admin User</span><div class="avatar" style="width:32px;height:32px;font-size:12px;">A</div></div>
+    </div>
+  </nav>
+
+  <div class="admin-layout">
+    <aside class="admin-sidebar">
+      <a href="index.html" class="admin-sidebar__link"><span class="admin-sidebar__icon"><i class="fas fa-tachometer-alt"></i></span> Dashboard</a>
+      <a href="users.html" class="admin-sidebar__link active"><span class="admin-sidebar__icon"><i class="fas fa-users"></i></span> Users</a>
+      <a href="programs.html" class="admin-sidebar__link"><span class="admin-sidebar__icon"><i class="fas fa-dumbbell"></i></span> Programmes</a>
+      <a href="bookings.html" class="admin-sidebar__link"><span class="admin-sidebar__icon"><i class="fas fa-calendar-check"></i></span> Bookings</a>
+      <a href="products.html" class="admin-sidebar__link"><span class="admin-sidebar__icon"><i class="fas fa-box"></i></span> Products</a>
+      <a href="orders.html" class="admin-sidebar__link"><span class="admin-sidebar__icon"><i class="fas fa-shopping-cart"></i></span> Orders</a>
+      <div style="margin-top:auto;padding:24px;"><a href="../index.html" class="admin-sidebar__link" style="color:rgba(255,255,255,.4);font-size:12px;"><span class="admin-sidebar__icon"><i class="fas fa-arrow-left"></i></span> Back to Site</a></div>
+    </aside>
+
+    <main class="admin-main">
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:24px;">
+        <h1>Users</h1>
+        <button class="btn btn--primary btn--sm"><i class="fas fa-plus"></i> Add User</button>
+      </div>
+
+      <div class="filter-bar" style="margin-bottom:24px;">
+        <input type="text" placeholder="Search users..." style="flex:1;padding:10px 14px;border:1.5px solid var(--border);border-radius:var(--radius-sm);font-size:13px;">
+        <select><option>All Roles</option><option>Admin</option><option>Member</option><option>Guest</option></select>
+        <select><option>All Status</option><option>Active</option><option>Inactive</option></select>
+      </div>
+
+      <div class="admin-card">
+        <table class="data-table">
+          <thead>
+            <tr><th>Name</th><th>Email</th><th>Role</th><th>Membership</th><th>Joined</th><th>Status</th><th>Actions</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>John Doe</strong></td><td>john.doe@email.com</td><td>Member</td><td><span class="chip">Monthly</span></td><td>15 Jan 2026</td><td><span class="badge badge--success">Active</span></td><td><button class="btn btn--ghost btn--sm">Edit</button></td></tr>
+            <tr><td><strong>Sarah Chen</strong></td><td>sarah.c@email.com</td><td>Member</td><td><span class="chip">Annual</span></td><td>3 Feb 2026</td><td><span class="badge badge--success">Active</span></td><td><button class="btn btn--ghost btn--sm">Edit</button></td></tr>
+            <tr><td><strong>Mike Park</strong></td><td>mike.park@email.com</td><td>Member</td><td><span class="chip">10-Pass</span></td><td>20 Mar 2026</td><td><span class="badge badge--success">Active</span></td><td><button class="btn btn--ghost btn--sm">Edit</button></td></tr>
+            <tr><td><strong>Lisa Wang</strong></td><td>lisa.w@email.com</td><td>Member</td><td>—</td><td>8 Apr 2026</td><td><span class="badge badge--warning">Inactive</span></td><td><button class="btn btn--ghost btn--sm">Edit</button></td></tr>
+            <tr><td><strong>Tom Lee</strong></td><td>tom.lee@email.com</td><td>Guest</td><td>—</td><td>1 Jun 2026</td><td><span class="badge badge--success">Active</span></td><td><button class="btn btn--ghost btn--sm">Edit</button></td></tr>
+            <tr><td><strong>Amy Liu</strong></td><td>amy.liu@email.com</td><td>Member</td><td><span class="chip">Monthly</span></td><td>12 May 2026</td><td><span class="badge badge--success">Active</span></td><td><button class="btn btn--ghost btn--sm">Edit</button></td></tr>
+            <tr><td><strong>Admin User</strong></td><td>admin@synergysports.co.nz</td><td><span style="color:var(--secondary);font-weight:600;">Admin</span></td><td>—</td><td>1 Jan 2025</td><td><span class="badge badge--success">Active</span></td><td><button class="btn btn--ghost btn--sm">Edit</button></td></tr>
+          </tbody>
+        </table>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-top:16px;font-size:13px;color:var(--text-muted);">
+          <span>Showing 1–7 of 1,284 users</span>
+          <div style="display:flex;gap:4px;">
+            <button class="btn btn--ghost btn--sm">← Prev</button>
+            <button class="btn btn--primary btn--sm">1</button>
+            <button class="btn btn--ghost btn--sm">2</button>
+            <button class="btn btn--ghost btn--sm">3</button>
+            <button class="btn btn--ghost btn--sm">Next →</button>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../assets/js/app.js"></script>
+</body>
+</html>

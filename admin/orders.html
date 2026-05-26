@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manage Orders — Admin — Synergy Sports Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav__inner">
+      <a href="../index.html" class="nav__logo">SYNERGY<span>.</span> <small style="font-size:11px;color:var(--secondary);font-weight:600;vertical-align:middle;">ADMIN</small></a>
+      <div class="nav__links"></div>
+      <div class="nav__actions"><span style="font-size:13px;color:var(--text-light);margin-right:12px;">Admin User</span><div class="avatar" style="width:32px;height:32px;font-size:12px;">A</div></div>
+    </div>
+  </nav>
+
+  <div class="admin-layout">
+    <aside class="admin-sidebar">
+      <a href="index.html" class="admin-sidebar__link"><span class="admin-sidebar__icon"><i class="fas fa-tachometer-alt"></i></span> Dashboard</a>
+      <a href="users.html" class="admin-sidebar__link"><span class="admin-sidebar__icon"><i class="fas fa-users"></i></span> Users</a>
+      <a href="programs.html" class="admin-sidebar__link"><span class="admin-sidebar__icon"><i class="fas fa-dumbbell"></i></span> Programmes</a>
+      <a href="bookings.html" class="admin-sidebar__link"><span class="admin-sidebar__icon"><i class="fas fa-calendar-check"></i></span> Bookings</a>
+      <a href="products.html" class="admin-sidebar__link"><span class="admin-sidebar__icon"><i class="fas fa-box"></i></span> Products</a>
+      <a href="orders.html" class="admin-sidebar__link active"><span class="admin-sidebar__icon"><i class="fas fa-shopping-cart"></i></span> Orders</a>
+      <div style="margin-top:auto;padding:24px;"><a href="../index.html" class="admin-sidebar__link" style="color:rgba(255,255,255,.4);font-size:12px;"><span class="admin-sidebar__icon"><i class="fas fa-arrow-left"></i></span> Back to Site</a></div>
+    </aside>
+
+    <main class="admin-main">
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:24px;">
+        <h1>Orders</h1>
+        <div style="display:flex;gap:8px;">
+          <button class="btn btn--outline btn--sm"><i class="fas fa-download"></i> Export CSV</button>
+        </div>
+      </div>
+
+      <div class="filter-bar" style="margin-bottom:24px;">
+        <input type="text" placeholder="Search order # or customer..." style="flex:1;padding:10px 14px;border:1.5px solid var(--border);border-radius:var(--radius-sm);font-size:13px;">
+        <select><option>All Status</option><option>Processing</option><option>Completed</option><option>Shipped</option><option>Refunded</option></select>
+        <input type="date" value="2026-06-01">
+        <span style="font-size:13px;color:var(--text-muted);">to</span>
+        <input type="date" value="2026-06-16">
+      </div>
+
+      <div class="admin-card">
+        <table class="data-table">
+          <thead>
+            <tr><th>Order #</th><th>Customer</th><th>Items</th><th>Total</th><th>Payment</th><th>Delivery</th><th>Date</th><th>Status</th><th>Actions</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>#ORD-0042</strong></td><td>John Doe</td><td>2 items</td><td>$149.99</td><td>Card</td><td>Pickup</td><td>10 Jun</td><td><span class="badge badge--warning">Processing</span></td><td><button class="btn btn--ghost btn--sm">View</button></td></tr>
+            <tr><td><strong>#ORD-0041</strong></td><td>Amy Liu</td><td>1 item</td><td>$160.00</td><td>Card</td><td>—</td><td>9 Jun</td><td><span class="badge badge--success">Completed</span></td><td><button class="btn btn--ghost btn--sm">View</button></td></tr>
+            <tr><td><strong>#ORD-0040</strong></td><td>David Kim</td><td>1 item</td><td>$60.00</td><td>Card</td><td>—</td><td>8 Jun</td><td><span class="badge badge--success">Completed</span></td><td><button class="btn btn--ghost btn--sm">View</button></td></tr>
+            <tr><td><strong>#ORD-0039</strong></td><td>Rachel T.</td><td>1 item</td><td>$89.99</td><td>Card</td><td>Shipping</td><td>7 Jun</td><td><span class="badge badge--info">Shipped</span></td><td><button class="btn btn--ghost btn--sm">View</button></td></tr>
+            <tr><td><strong>#ORD-0038</strong></td><td>Chris W.</td><td>1 item</td><td>$35.00</td><td>Bank</td><td>Pickup</td><td>5 Jun</td><td><span class="badge badge--success">Delivered</span></td><td><button class="btn btn--ghost btn--sm">View</button></td></tr>
+            <tr><td><strong>#ORD-0037</strong></td><td>Lisa Wang</td><td>3 items</td><td>$259.00</td><td>Card</td><td>Shipping</td><td>4 Jun</td><td><span class="badge badge--success">Delivered</span></td><td><button class="btn btn--ghost btn--sm">View</button></td></tr>
+            <tr><td><strong>#ORD-0036</strong></td><td>Tom Lee</td><td>1 item</td><td>$349.00</td><td>Card</td><td>—</td><td>2 Jun</td><td><span class="badge badge--success">Completed</span></td><td><button class="btn btn--ghost btn--sm">View</button></td></tr>
+          </tbody>
+        </table>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-top:16px;font-size:13px;color:var(--text-muted);">
+          <span>Showing 1–7 of 42 orders</span>
+          <div style="display:flex;gap:4px;">
+            <button class="btn btn--ghost btn--sm">← Prev</button>
+            <button class="btn btn--primary btn--sm">1</button>
+            <button class="btn btn--ghost btn--sm">2</button>
+            <button class="btn btn--ghost btn--sm">Next →</button>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../assets/js/app.js"></script>
+</body>
+</html>

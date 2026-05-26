@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop — Synergy Sports Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">SYNERGY<span>.</span></a>
+      <div class="nav__links">
+        <a href="index.html" class="nav__link">Home</a>
+        <a href="about.html" class="nav__link">About Us</a>
+        <a href="programs.html" class="nav__link">Programs</a>
+        <a href="venue-hire.html" class="nav__link">Venue Hire</a>
+        <a href="shop.html" class="nav__link active">Shop</a>
+        <a href="news.html" class="nav__link">News</a>
+        <a href="contact.html" class="nav__link">Contact</a>
+      </div>
+      <div class="nav__actions">
+        <a href="cart.html" class="nav__cart"><i class="fas fa-shopping-bag"></i><span class="nav__cart-badge">2</span></a>
+        <a href="login.html" class="btn btn--primary btn--sm">Login</a>
+      </div>
+      <button class="nav__hamburger"><span></span></button>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <h1>Shop</h1>
+    <p>Passes, memberships & sports equipment</p>
+    <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Shop</span></div>
+  </section>
+
+  <!-- SHOP -->
+  <section class="section">
+    <div class="container">
+      <!-- Tabs -->
+      <div class="tabs">
+        <div class="tab active" data-tab="passes">Passes & Memberships</div>
+        <div class="tab" data-tab="equipment">Sports Equipment</div>
+      </div>
+
+      <!-- Passes -->
+      <div id="passes" class="tab-content active">
+        <div class="grid grid--4">
+          <div class="card" style="text-align:center;">
+            <div class="card__body">
+              <div style="font-size:32px;margin-bottom:8px;">🎫</div>
+              <h3 class="card__title">Single Entry</h3>
+              <p class="card__text">1 session pass — basketball / table tennis</p>
+              <p class="card__price" style="font-size:1.5rem;">$8</p>
+              <button onclick="addToCart('Single Entry Pass')" class="btn btn--primary btn--sm btn--block" style="margin-top:12px;">Add to Cart</button>
+            </div>
+          </div>
+          <div class="card" style="text-align:center;">
+            <div class="card__body">
+              <div style="font-size:32px;margin-bottom:8px;">🎟️</div>
+              <h3 class="card__title">10-Pass Card</h3>
+              <p class="card__text">10 entry sessions — save $20!</p>
+              <p class="card__price" style="font-size:1.5rem;">$60</p>
+              <p style="font-size:12px;color:var(--accent);font-weight:600;">25% OFF</p>
+              <button onclick="addToCart('10-Pass Card')" class="btn btn--primary btn--sm btn--block" style="margin-top:12px;">Add to Cart</button>
+            </div>
+          </div>
+          <div class="card" style="text-align:center;border:2px solid var(--secondary);">
+            <div class="card__body">
+              <span class="card__badge" style="background:var(--secondary);color:#fff;margin-bottom:12px;">Popular</span>
+              <div style="font-size:32px;margin-bottom:8px;">⭐</div>
+              <h3 class="card__title">Monthly Membership</h3>
+              <p class="card__text">Unlimited access all facilities</p>
+              <p class="card__price" style="font-size:1.5rem;">$160<small style="font-weight:400;font-size:12px;">/month</small></p>
+              <button onclick="addToCart('Monthly Membership')" class="btn btn--secondary btn--sm btn--block" style="margin-top:12px;">Add to Cart</button>
+            </div>
+          </div>
+          <div class="card" style="text-align:center;">
+            <div class="card__body">
+              <div style="font-size:32px;margin-bottom:8px;">💎</div>
+              <h3 class="card__title">Annual Membership</h3>
+              <p class="card__text">Best value — all access year-round</p>
+              <p class="card__price" style="font-size:1.5rem;">$349<small style="font-weight:400;font-size:12px;">/year</small></p>
+              <p style="font-size:12px;color:var(--accent);font-weight:600;">Save $71/year</p>
+              <button onclick="addToCart('Annual Membership')" class="btn btn--primary btn--sm btn--block" style="margin-top:12px;">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top:32px;">
+          <h3 style="margin-bottom:16px;">Membership Benefits</h3>
+          <div class="grid grid--3">
+            <div style="display:flex;gap:12px;align-items:start;">
+              <i class="fas fa-check-circle" style="color:var(--accent);margin-top:3px;"></i>
+              <div><strong style="font-size:14px;">Discounted Court Hire</strong><p style="font-size:13px;color:var(--text-light);">$5–$10 off per hour on all bookings</p></div>
+            </div>
+            <div style="display:flex;gap:12px;align-items:start;">
+              <i class="fas fa-check-circle" style="color:var(--accent);margin-top:3px;"></i>
+              <div><strong style="font-size:14px;">Priority Booking</strong><p style="font-size:13px;color:var(--text-light);">Book up to 14 days in advance</p></div>
+            </div>
+            <div style="display:flex;gap:12px;align-items:start;">
+              <i class="fas fa-check-circle" style="color:var(--accent);margin-top:3px;"></i>
+              <div><strong style="font-size:14px;">Free Programme Trial</strong><p style="font-size:13px;color:var(--text-light);">One free trial session per programme</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Equipment -->
+      <div id="equipment" class="tab-content">
+        <div class="filter-bar">
+          <select>
+            <option>All Categories</option>
+            <option>Basketball</option>
+            <option>Badminton</option>
+            <option>Table Tennis</option>
+            <option>Volleyball</option>
+            <option>Accessories</option>
+          </select>
+          <select>
+            <option>Sort: Popular</option>
+            <option>Price: Low to High</option>
+            <option>Price: High to Low</option>
+            <option>Newest</option>
+          </select>
+        </div>
+        <div class="grid grid--4">
+          <div class="card">
+            <div class="card__img" style="height:180px;background:#f0f7fb;display:flex;align-items:center;justify-content:center;font-size:48px;">🏀</div>
+            <div class="card__body">
+              <h3 class="card__title">Spalding TF-1000</h3>
+              <p class="card__text">Indoor game basketball, size 7</p>
+              <div style="display:flex;align-items:center;justify-content:space-between;margin-top:8px;">
+                <span class="card__price">$89.99</span>
+                <button onclick="addToCart('Spalding TF-1000')" class="btn btn--primary btn--sm">Add</button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card__img" style="height:180px;background:#f0f7fb;display:flex;align-items:center;justify-content:center;font-size:48px;">🏸</div>
+            <div class="card__body">
+              <h3 class="card__title">Yonex Nanoflare 270</h3>
+              <p class="card__text">All-round badminton racket</p>
+              <div style="display:flex;align-items:center;justify-content:space-between;margin-top:8px;">
+                <span class="card__price">$129.00</span>
+                <button onclick="addToCart('Yonex Nanoflare 270')" class="btn btn--primary btn--sm">Add</button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card__img" style="height:180px;background:#f0f7fb;display:flex;align-items:center;justify-content:center;font-size:48px;">🏓</div>
+            <div class="card__body">
+              <h3 class="card__title">DHS Hurricane Bat</h3>
+              <p class="card__text">Professional table tennis paddle</p>
+              <div style="display:flex;align-items:center;justify-content:space-between;margin-top:8px;">
+                <span class="card__price">$65.00</span>
+                <button onclick="addToCart('DHS Hurricane Bat')" class="btn btn--primary btn--sm">Add</button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card__img" style="height:180px;background:#f0f7fb;display:flex;align-items:center;justify-content:center;font-size:48px;">🏐</div>
+            <div class="card__body">
+              <h3 class="card__title">Mikasa MVA200</h3>
+              <p class="card__text">Official match volleyball</p>
+              <div style="display:flex;align-items:center;justify-content:space-between;margin-top:8px;">
+                <span class="card__price">$95.00</span>
+                <button onclick="addToCart('Mikasa MVA200')" class="btn btn--primary btn--sm">Add</button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card__img" style="height:180px;background:#f0f7fb;display:flex;align-items:center;justify-content:center;font-size:48px;">🎒</div>
+            <div class="card__body">
+              <h3 class="card__title">Synergy Sports Bag</h3>
+              <p class="card__text">Branded sports duffel bag</p>
+              <div style="display:flex;align-items:center;justify-content:space-between;margin-top:8px;">
+                <span class="card__price">$45.00</span>
+                <button onclick="addToCart('Synergy Sports Bag')" class="btn btn--primary btn--sm">Add</button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card__img" style="height:180px;background:#f0f7fb;display:flex;align-items:center;justify-content:center;font-size:48px;">👕</div>
+            <div class="card__body">
+              <h3 class="card__title">Training T-Shirt</h3>
+              <p class="card__text">Dry-fit sports tee — S/M/L/XL</p>
+              <div style="display:flex;align-items:center;justify-content:space-between;margin-top:8px;">
+                <span class="card__price">$35.00</span>
+                <button onclick="addToCart('Training T-Shirt')" class="btn btn--primary btn--sm">Add</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div><div class="footer__brand">SYNERGY<span>.</span></div><p class="footer__desc">West Auckland's premier multi-sports centre.</p></div>
+        <div><h4>Quick Links</h4><a href="programs.html" class="footer__link">Programs</a><a href="venue-hire.html" class="footer__link">Venue Hire</a><a href="shop.html" class="footer__link">Shop</a><a href="contact.html" class="footer__link">Contact</a></div>
+        <div><h4>Programs</h4><a href="programs.html" class="footer__link">Afterschool Basketball</a><a href="programs.html" class="footer__link">Junior Badminton</a><a href="programs.html" class="footer__link">Holiday Camps</a></div>
+        <div><h4>Opening Hours</h4><p class="footer__desc">Mon–Sun 10am–10pm</p><div class="footer__social" style="margin-top:12px;"><a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-youtube"></i></a></div></div>
+      </div>
+      <div class="footer__bottom"><span>&copy; 2026 Synergy Sports Hub.</span><div style="display:flex;gap:16px;"><a href="#" class="footer__link">Terms</a><a href="#" class="footer__link">Privacy</a></div></div>
+    </div>
+  </footer>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

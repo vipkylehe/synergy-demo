@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Account — Synergy Sports Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">SYNERGY<span>.</span></a>
+      <div class="nav__links">
+        <a href="index.html" class="nav__link">Home</a>
+        <a href="about.html" class="nav__link">About Us</a>
+        <a href="programs.html" class="nav__link">Programs</a>
+        <a href="venue-hire.html" class="nav__link">Venue Hire</a>
+        <a href="shop.html" class="nav__link">Shop</a>
+        <a href="news.html" class="nav__link">News</a>
+        <a href="contact.html" class="nav__link">Contact</a>
+      </div>
+      <div class="nav__actions">
+        <a href="cart.html" class="nav__cart"><i class="fas fa-shopping-bag"></i><span class="nav__cart-badge">2</span></a>
+        <div class="avatar" style="width:32px;height:32px;font-size:12px;">JD</div>
+      </div>
+      <button class="nav__hamburger"><span></span></button>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <h1>My Account</h1>
+    <p>Welcome back, John!</p>
+    <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>My Account</span></div>
+  </section>
+
+  <!-- ACCOUNT -->
+  <section class="section">
+    <div class="container">
+      <!-- Tabs -->
+      <div class="tabs">
+        <div class="tab active" data-tab="overview">Overview</div>
+        <div class="tab" data-tab="programmes">My Programmes</div>
+        <div class="tab" data-tab="bookings">My Bookings</div>
+        <div class="tab" data-tab="orders">My Orders</div>
+        <div class="tab" data-tab="profile">Profile</div>
+      </div>
+
+      <!-- Overview -->
+      <div id="overview" class="tab-content active">
+        <div class="grid grid--4">
+          <div class="card" style="text-align:center;">
+            <div class="card__body">
+              <div style="font-size:24px;margin-bottom:8px;">⭐</div>
+              <p style="font-size:12px;color:var(--text-muted);text-transform:uppercase;">Membership</p>
+              <p style="font-weight:700;">Monthly Member</p>
+            </div>
+          </div>
+          <div class="card" style="text-align:center;">
+            <div class="card__body">
+              <div style="font-size:24px;margin-bottom:8px;">🏀</div>
+              <p style="font-size:12px;color:var(--text-muted);text-transform:uppercase;">Active Programmes</p>
+              <p style="font-weight:700;font-size:1.5rem;">2</p>
+            </div>
+          </div>
+          <div class="card" style="text-align:center;">
+            <div class="card__body">
+              <div style="font-size:24px;margin-bottom:8px;">📅</div>
+              <p style="font-size:12px;color:var(--text-muted);text-transform:uppercase;">Upcoming Bookings</p>
+              <p style="font-weight:700;font-size:1.5rem;">3</p>
+            </div>
+          </div>
+          <div class="card" style="text-align:center;">
+            <div class="card__body">
+              <div style="font-size:24px;margin-bottom:8px;">🎫</div>
+              <p style="font-size:12px;color:var(--text-muted);text-transform:uppercase;">Pass Balance</p>
+              <p style="font-weight:700;font-size:1.5rem;">7 entries</p>
+            </div>
+          </div>
+        </div>
+        <div style="margin-top:32px;">
+          <h3 style="margin-bottom:16px;">Quick Actions</h3>
+          <div style="display:flex;gap:12px;flex-wrap:wrap;">
+            <a href="venue-booking.html" class="btn btn--primary">Book a Court</a>
+            <a href="programs.html" class="btn btn--outline">Browse Programmes</a>
+            <a href="shop.html" class="btn btn--outline">Visit Shop</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- My Programmes -->
+      <div id="programmes" class="tab-content">
+        <div class="grid grid--2">
+          <div class="card">
+            <div class="card__body">
+              <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;">
+                <span class="badge badge--success">Active</span>
+                <span style="font-size:12px;color:var(--text-muted);">Week 6 of 10</span>
+              </div>
+              <h3 class="card__title">Basketball — Intermediate</h3>
+              <p class="card__text">Mon & Wed 5:00–6:30pm • 44 Portage Rd</p>
+              <div style="background:var(--border);height:6px;border-radius:3px;margin-top:12px;">
+                <div style="width:60%;height:100%;background:var(--accent);border-radius:3px;"></div>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card__body">
+              <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;">
+                <span class="badge badge--success">Active</span>
+                <span style="font-size:12px;color:var(--text-muted);">Week 4 of 10</span>
+              </div>
+              <h3 class="card__title">Badminton — Junior Club</h3>
+              <p class="card__text">Saturday 10:00–11:30am • 38 Portage Rd</p>
+              <div style="background:var(--border);height:6px;border-radius:3px;margin-top:12px;">
+                <div style="width:40%;height:100%;background:var(--accent);border-radius:3px;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- My Bookings -->
+      <div id="bookings" class="tab-content">
+        <table class="data-table">
+          <thead>
+            <tr><th>Date</th><th>Venue</th><th>Court</th><th>Time</th><th>Status</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Mon 16 Jun</td><td>44 Portage Rd</td><td>Basketball Half Court A</td><td>18:00–19:00</td><td><span class="badge badge--success">Confirmed</span></td></tr>
+            <tr><td>Wed 18 Jun</td><td>38 Portage Rd</td><td>Badminton Court 3</td><td>19:00–20:00</td><td><span class="badge badge--success">Confirmed</span></td></tr>
+            <tr><td>Sat 21 Jun</td><td>44 Portage Rd</td><td>Table Tennis 1-2</td><td>14:00–15:00</td><td><span class="badge badge--warning">Pending</span></td></tr>
+            <tr><td>Mon 9 Jun</td><td>44 Portage Rd</td><td>Basketball Full Court</td><td>20:00–21:00</td><td><span class="badge badge--info">Completed</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- My Orders -->
+      <div id="orders" class="tab-content">
+        <table class="data-table">
+          <thead>
+            <tr><th>Order #</th><th>Date</th><th>Items</th><th>Total</th><th>Status</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>#ORD-2026-0042</td><td>10 Jun 2026</td><td>10-Pass Card, Spalding TF-1000</td><td>$149.99</td><td><span class="badge badge--warning">Processing</span></td></tr>
+            <tr><td>#ORD-2026-0035</td><td>28 May 2026</td><td>Monthly Membership</td><td>$160.00</td><td><span class="badge badge--success">Completed</span></td></tr>
+            <tr><td>#ORD-2026-0021</td><td>14 May 2026</td><td>Training T-Shirt (L)</td><td>$35.00</td><td><span class="badge badge--success">Delivered</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Profile -->
+      <div id="profile" class="tab-content">
+        <div style="max-width:600px;">
+          <form onsubmit="event.preventDefault();showToast('Profile updated successfully!');">
+            <div class="form-row">
+              <div class="form-group"><label>First Name</label><input type="text" class="form-control" value="John"></div>
+              <div class="form-group"><label>Last Name</label><input type="text" class="form-control" value="Doe"></div>
+            </div>
+            <div class="form-group"><label>Email</label><input type="email" class="form-control" value="john.doe@email.com"></div>
+            <div class="form-group"><label>Phone</label><input type="tel" class="form-control" value="021 234 5678"></div>
+            <div class="form-group"><label>Date of Birth</label><input type="date" class="form-control" value="1995-03-15"></div>
+            <hr class="divider">
+            <h3 style="margin-bottom:16px;">Change Password</h3>
+            <div class="form-group"><label>Current Password</label><input type="password" class="form-control" placeholder="Enter current password"></div>
+            <div class="form-group"><label>New Password</label><input type="password" class="form-control" placeholder="Min 8 characters"></div>
+            <button type="submit" class="btn btn--primary">Save Changes</button>
+            <a href="login.html" class="btn btn--ghost" style="margin-left:12px;">Logout</a>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div><div class="footer__brand">SYNERGY<span>.</span></div><p class="footer__desc">West Auckland's premier multi-sports centre.</p></div>
+        <div><h4>Quick Links</h4><a href="programs.html" class="footer__link">Programs</a><a href="venue-hire.html" class="footer__link">Venue Hire</a><a href="shop.html" class="footer__link">Shop</a><a href="contact.html" class="footer__link">Contact</a></div>
+        <div><h4>Programs</h4><a href="programs.html" class="footer__link">Afterschool Basketball</a><a href="programs.html" class="footer__link">Junior Badminton</a><a href="programs.html" class="footer__link">Holiday Camps</a></div>
+        <div><h4>Opening Hours</h4><p class="footer__desc">Mon–Sun 10am–10pm</p></div>
+      </div>
+      <div class="footer__bottom"><span>&copy; 2026 Synergy Sports Hub.</span><div style="display:flex;gap:16px;"><a href="#" class="footer__link">Terms</a><a href="#" class="footer__link">Privacy</a></div></div>
+    </div>
+  </footer>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

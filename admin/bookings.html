@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manage Bookings — Admin — Synergy Sports Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav__inner">
+      <a href="../index.html" class="nav__logo">SYNERGY<span>.</span> <small style="font-size:11px;color:var(--secondary);font-weight:600;vertical-align:middle;">ADMIN</small></a>
+      <div class="nav__links"></div>
+      <div class="nav__actions"><span style="font-size:13px;color:var(--text-light);margin-right:12px;">Admin User</span><div class="avatar" style="width:32px;height:32px;font-size:12px;">A</div></div>
+    </div>
+  </nav>
+
+  <div class="admin-layout">
+    <aside class="admin-sidebar">
+      <a href="index.html" class="admin-sidebar__link"><span class="admin-sidebar__icon"><i class="fas fa-tachometer-alt"></i></span> Dashboard</a>
+      <a href="users.html" class="admin-sidebar__link"><span class="admin-sidebar__icon"><i class="fas fa-users"></i></span> Users</a>
+      <a href="programs.html" class="admin-sidebar__link"><span class="admin-sidebar__icon"><i class="fas fa-dumbbell"></i></span> Programmes</a>
+      <a href="bookings.html" class="admin-sidebar__link active"><span class="admin-sidebar__icon"><i class="fas fa-calendar-check"></i></span> Bookings</a>
+      <a href="products.html" class="admin-sidebar__link"><span class="admin-sidebar__icon"><i class="fas fa-box"></i></span> Products</a>
+      <a href="orders.html" class="admin-sidebar__link"><span class="admin-sidebar__icon"><i class="fas fa-shopping-cart"></i></span> Orders</a>
+      <div style="margin-top:auto;padding:24px;"><a href="../index.html" class="admin-sidebar__link" style="color:rgba(255,255,255,.4);font-size:12px;"><span class="admin-sidebar__icon"><i class="fas fa-arrow-left"></i></span> Back to Site</a></div>
+    </aside>
+
+    <main class="admin-main">
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:24px;">
+        <h1>Bookings</h1>
+        <button class="btn btn--primary btn--sm"><i class="fas fa-plus"></i> New Booking</button>
+      </div>
+
+      <div class="filter-bar" style="margin-bottom:24px;">
+        <input type="date" value="2026-06-16">
+        <select><option>All Venues</option><option>44 Portage Road</option><option>38 Portage Road</option><option>36 Portage Road</option></select>
+        <select><option>All Courts</option><option>Basketball Half A</option><option>Basketball Half B</option><option>Basketball Full</option><option>Badminton 1-5</option><option>Table Tennis 1-6</option><option>Volleyball Full</option></select>
+        <select><option>All Status</option><option>Confirmed</option><option>Pending</option><option>Cancelled</option></select>
+      </div>
+
+      <div class="admin-card">
+        <table class="data-table">
+          <thead>
+            <tr><th>ID</th><th>User</th><th>Venue</th><th>Court</th><th>Date</th><th>Time</th><th>Amount</th><th>Status</th><th>Actions</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>#B-2041</td><td>John Doe</td><td>44 Portage</td><td>Basketball Half A</td><td>16 Jun</td><td>18:00–19:00</td><td>$45</td><td><span class="badge badge--success">Confirmed</span></td><td><button class="btn btn--ghost btn--sm">View</button></td></tr>
+            <tr><td>#B-2040</td><td>Sarah Chen</td><td>38 Portage</td><td>Badminton Ct 3</td><td>16 Jun</td><td>19:00–20:00</td><td>$23</td><td><span class="badge badge--success">Confirmed</span></td><td><button class="btn btn--ghost btn--sm">View</button></td></tr>
+            <tr><td>#B-2039</td><td>Mike Park</td><td>44 Portage</td><td>Table Tennis 1</td><td>16 Jun</td><td>20:00–21:00</td><td>$16</td><td><span class="badge badge--warning">Pending</span></td><td><button class="btn btn--ghost btn--sm">View</button></td></tr>
+            <tr><td>#B-2038</td><td>Lisa Wang</td><td>36 Portage</td><td>Volleyball Full</td><td>17 Jun</td><td>18:00–20:00</td><td>$140</td><td><span class="badge badge--success">Confirmed</span></td><td><button class="btn btn--ghost btn--sm">View</button></td></tr>
+            <tr><td>#B-2037</td><td>Tom Lee</td><td>44 Portage</td><td>Pickleball Ct 2</td><td>17 Jun</td><td>19:00–20:00</td><td>$20</td><td><span class="badge badge--warning">Pending</span></td><td><button class="btn btn--ghost btn--sm">View</button></td></tr>
+            <tr><td>#B-2036</td><td>Amy Liu</td><td>44 Portage</td><td>Basketball Full</td><td>18 Jun</td><td>20:00–22:00</td><td>$140</td><td><span class="badge badge--success">Confirmed</span></td><td><button class="btn btn--ghost btn--sm">View</button></td></tr>
+            <tr><td>#B-2035</td><td>Chris W.</td><td>38 Portage</td><td>Badminton Ct 1</td><td>15 Jun</td><td>15:00–16:00</td><td>$15</td><td><span class="badge badge--danger">Cancelled</span></td><td><button class="btn btn--ghost btn--sm">View</button></td></tr>
+          </tbody>
+        </table>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-top:16px;font-size:13px;color:var(--text-muted);">
+          <span>Showing 1–7 of 342 bookings</span>
+          <div style="display:flex;gap:4px;">
+            <button class="btn btn--ghost btn--sm">← Prev</button>
+            <button class="btn btn--primary btn--sm">1</button>
+            <button class="btn btn--ghost btn--sm">2</button>
+            <button class="btn btn--ghost btn--sm">3</button>
+            <button class="btn btn--ghost btn--sm">Next →</button>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../assets/js/app.js"></script>
+</body>
+</html>

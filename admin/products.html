@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manage Products — Admin — Synergy Sports Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav__inner">
+      <a href="../index.html" class="nav__logo">SYNERGY<span>.</span> <small style="font-size:11px;color:var(--secondary);font-weight:600;vertical-align:middle;">ADMIN</small></a>
+      <div class="nav__links"></div>
+      <div class="nav__actions"><span style="font-size:13px;color:var(--text-light);margin-right:12px;">Admin User</span><div class="avatar" style="width:32px;height:32px;font-size:12px;">A</div></div>
+    </div>
+  </nav>
+
+  <div class="admin-layout">
+    <aside class="admin-sidebar">
+      <a href="index.html" class="admin-sidebar__link"><span class="admin-sidebar__icon"><i class="fas fa-tachometer-alt"></i></span> Dashboard</a>
+      <a href="users.html" class="admin-sidebar__link"><span class="admin-sidebar__icon"><i class="fas fa-users"></i></span> Users</a>
+      <a href="programs.html" class="admin-sidebar__link"><span class="admin-sidebar__icon"><i class="fas fa-dumbbell"></i></span> Programmes</a>
+      <a href="bookings.html" class="admin-sidebar__link"><span class="admin-sidebar__icon"><i class="fas fa-calendar-check"></i></span> Bookings</a>
+      <a href="products.html" class="admin-sidebar__link active"><span class="admin-sidebar__icon"><i class="fas fa-box"></i></span> Products</a>
+      <a href="orders.html" class="admin-sidebar__link"><span class="admin-sidebar__icon"><i class="fas fa-shopping-cart"></i></span> Orders</a>
+      <div style="margin-top:auto;padding:24px;"><a href="../index.html" class="admin-sidebar__link" style="color:rgba(255,255,255,.4);font-size:12px;"><span class="admin-sidebar__icon"><i class="fas fa-arrow-left"></i></span> Back to Site</a></div>
+    </aside>
+
+    <main class="admin-main">
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:24px;">
+        <h1>Products</h1>
+        <button class="btn btn--primary btn--sm"><i class="fas fa-plus"></i> Add Product</button>
+      </div>
+
+      <div class="admin-card">
+        <table class="data-table">
+          <thead>
+            <tr><th>Product</th><th>Category</th><th>Price</th><th>Stock</th><th>Status</th><th>Actions</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Single Entry Pass</strong></td><td>Passes</td><td>$8.00</td><td>∞</td><td><span class="badge badge--success">Active</span></td><td><button class="btn btn--ghost btn--sm">Edit</button></td></tr>
+            <tr><td><strong>10-Pass Card</strong></td><td>Passes</td><td>$60.00</td><td>∞</td><td><span class="badge badge--success">Active</span></td><td><button class="btn btn--ghost btn--sm">Edit</button></td></tr>
+            <tr><td><strong>Monthly Membership</strong></td><td>Membership</td><td>$160.00/mo</td><td>∞</td><td><span class="badge badge--success">Active</span></td><td><button class="btn btn--ghost btn--sm">Edit</button></td></tr>
+            <tr><td><strong>Annual Membership</strong></td><td>Membership</td><td>$349.00/yr</td><td>∞</td><td><span class="badge badge--success">Active</span></td><td><button class="btn btn--ghost btn--sm">Edit</button></td></tr>
+            <tr><td><strong>Spalding TF-1000</strong></td><td>Basketball</td><td>$89.99</td><td>24</td><td><span class="badge badge--success">Active</span></td><td><button class="btn btn--ghost btn--sm">Edit</button></td></tr>
+            <tr><td><strong>Yonex Nanoflare 270</strong></td><td>Badminton</td><td>$129.00</td><td>15</td><td><span class="badge badge--success">Active</span></td><td><button class="btn btn--ghost btn--sm">Edit</button></td></tr>
+            <tr><td><strong>DHS Hurricane Bat</strong></td><td>Table Tennis</td><td>$65.00</td><td>18</td><td><span class="badge badge--success">Active</span></td><td><button class="btn btn--ghost btn--sm">Edit</button></td></tr>
+            <tr><td><strong>Mikasa MVA200</strong></td><td>Volleyball</td><td>$95.00</td><td>8</td><td><span class="badge badge--warning">Low Stock</span></td><td><button class="btn btn--ghost btn--sm">Edit</button></td></tr>
+            <tr><td><strong>Synergy Sports Bag</strong></td><td>Accessories</td><td>$45.00</td><td>30</td><td><span class="badge badge--success">Active</span></td><td><button class="btn btn--ghost btn--sm">Edit</button></td></tr>
+            <tr><td><strong>Training T-Shirt</strong></td><td>Accessories</td><td>$35.00</td><td>42</td><td><span class="badge badge--success">Active</span></td><td><button class="btn btn--ghost btn--sm">Edit</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+  </div>
+  <script src="../assets/js/app.js"></script>
+</body>
+</html>

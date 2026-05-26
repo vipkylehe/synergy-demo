@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manage Programmes — Admin — Synergy Sports Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav__inner">
+      <a href="../index.html" class="nav__logo">SYNERGY<span>.</span> <small style="font-size:11px;color:var(--secondary);font-weight:600;vertical-align:middle;">ADMIN</small></a>
+      <div class="nav__links"></div>
+      <div class="nav__actions"><span style="font-size:13px;color:var(--text-light);margin-right:12px;">Admin User</span><div class="avatar" style="width:32px;height:32px;font-size:12px;">A</div></div>
+    </div>
+  </nav>
+
+  <div class="admin-layout">
+    <aside class="admin-sidebar">
+      <a href="index.html" class="admin-sidebar__link"><span class="admin-sidebar__icon"><i class="fas fa-tachometer-alt"></i></span> Dashboard</a>
+      <a href="users.html" class="admin-sidebar__link"><span class="admin-sidebar__icon"><i class="fas fa-users"></i></span> Users</a>
+      <a href="programs.html" class="admin-sidebar__link active"><span class="admin-sidebar__icon"><i class="fas fa-dumbbell"></i></span> Programmes</a>
+      <a href="bookings.html" class="admin-sidebar__link"><span class="admin-sidebar__icon"><i class="fas fa-calendar-check"></i></span> Bookings</a>
+      <a href="products.html" class="admin-sidebar__link"><span class="admin-sidebar__icon"><i class="fas fa-box"></i></span> Products</a>
+      <a href="orders.html" class="admin-sidebar__link"><span class="admin-sidebar__icon"><i class="fas fa-shopping-cart"></i></span> Orders</a>
+      <div style="margin-top:auto;padding:24px;"><a href="../index.html" class="admin-sidebar__link" style="color:rgba(255,255,255,.4);font-size:12px;"><span class="admin-sidebar__icon"><i class="fas fa-arrow-left"></i></span> Back to Site</a></div>
+    </aside>
+
+    <main class="admin-main">
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:24px;">
+        <h1>Programmes</h1>
+        <button class="btn btn--primary btn--sm"><i class="fas fa-plus"></i> Create Programme</button>
+      </div>
+
+      <div class="admin-card">
+        <table class="data-table">
+          <thead>
+            <tr><th>Programme</th><th>Sport</th><th>Schedule</th><th>Venue</th><th>Price</th><th>Enrolled</th><th>Status</th><th>Actions</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Basketball Intermediate</strong></td><td>Basketball</td><td>Mon & Wed 5–6:30pm</td><td>44 Portage</td><td>$200</td><td>14/20</td><td><span class="badge badge--success">Open</span></td><td><button class="btn btn--ghost btn--sm">Edit</button></td></tr>
+            <tr><td><strong>Badminton Junior Club</strong></td><td>Badminton</td><td>Sat 10–11:30am</td><td>38 Portage</td><td>$200</td><td>18/24</td><td><span class="badge badge--success">Open</span></td><td><button class="btn btn--ghost btn--sm">Edit</button></td></tr>
+            <tr><td><strong>Volleyball Senior Social</strong></td><td>Volleyball</td><td>Tue & Thu 7–8:30pm</td><td>36 Portage</td><td>$180</td><td>12/16</td><td><span class="badge badge--success">Open</span></td><td><button class="btn btn--ghost btn--sm">Edit</button></td></tr>
+            <tr><td><strong>Basketball Junior Stars</strong></td><td>Basketball</td><td>Tue 4–5pm</td><td>44 Portage</td><td>$120</td><td>20/20</td><td><span class="badge badge--danger">Full</span></td><td><button class="btn btn--ghost btn--sm">Edit</button></td></tr>
+            <tr><td><strong>Table Tennis Beginner</strong></td><td>Table Tennis</td><td>Fri 4–5:30pm</td><td>44 Portage</td><td>$150</td><td>8/12</td><td><span class="badge badge--success">Open</span></td><td><button class="btn btn--ghost btn--sm">Edit</button></td></tr>
+            <tr><td><strong>Pickleball Adult Social</strong></td><td>Pickleball</td><td>Wed 7:30–9pm</td><td>44 Portage</td><td>$160</td><td>0/16</td><td><span class="badge badge--warning">Coming Soon</span></td><td><button class="btn btn--ghost btn--sm">Edit</button></td></tr>
+            <tr><td><strong>Holiday Multi-Sports Camp</strong></td><td>Multi</td><td>Jul 7–18 9am–3pm</td><td>44 Portage</td><td>$55/day</td><td>32/40</td><td><span class="badge badge--success">Open</span></td><td><button class="btn btn--ghost btn--sm">Edit</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+  </div>
+  <script src="../assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book a Court — Synergy Sports Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">SYNERGY<span>.</span></a>
+      <div class="nav__links">
+        <a href="index.html" class="nav__link">Home</a>
+        <a href="about.html" class="nav__link">About Us</a>
+        <a href="programs.html" class="nav__link">Programs</a>
+        <a href="venue-hire.html" class="nav__link active">Venue Hire</a>
+        <a href="shop.html" class="nav__link">Shop</a>
+        <a href="news.html" class="nav__link">News</a>
+        <a href="contact.html" class="nav__link">Contact</a>
+      </div>
+      <div class="nav__actions">
+        <a href="cart.html" class="nav__cart"><i class="fas fa-shopping-bag"></i><span class="nav__cart-badge">2</span></a>
+        <a href="login.html" class="btn btn--primary btn--sm">Login</a>
+      </div>
+      <button class="nav__hamburger"><span></span></button>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <h1>Book a Court</h1>
+    <p>Select your venue, court, and time slot</p>
+    <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><a href="venue-hire.html">Venue Hire</a><span>/</span><span>Booking</span></div>
+  </section>
+
+  <!-- BOOKING -->
+  <section class="section">
+    <div class="container">
+      <!-- Filters -->
+      <div class="filter-bar">
+        <select id="venueSelect">
+          <option>44 Portage Road — Main</option>
+          <option>38 Portage Road — Badminton</option>
+          <option>36 Portage Road — Volleyball</option>
+        </select>
+        <select id="courtSelect">
+          <option>Basketball Half Court A</option>
+          <option>Basketball Half Court B</option>
+          <option>Basketball Full Court</option>
+          <option>Table Tennis 1-2</option>
+          <option>Pickleball Court 1</option>
+          <option>Badminton Court 1</option>
+        </select>
+        <input type="date" id="bookingDate" value="2026-06-16">
+        <span style="font-size:13px;color:var(--text-muted);margin-left:auto;">
+          <span style="display:inline-block;width:12px;height:12px;background:#dcfce7;border-radius:3px;margin-right:4px;"></span>Available
+          <span style="display:inline-block;width:12px;height:12px;background:#fef2f2;border-radius:3px;margin-left:12px;margin-right:4px;"></span>Booked
+          <span style="display:inline-block;width:12px;height:12px;background:var(--primary);border-radius:3px;margin-left:12px;margin-right:4px;"></span>Selected
+        </span>
+      </div>
+
+      <!-- Weekly Calendar -->
+      <div class="calendar">
+        <table class="calendar-table">
+          <thead>
+            <tr>
+              <th>Time</th>
+              <th>Mon 16</th>
+              <th>Tue 17</th>
+              <th>Wed 18</th>
+              <th>Thu 19</th>
+              <th>Fri 20</th>
+              <th>Sat 21</th>
+              <th>Sun 22</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="time-label">10:00</span></td>
+              <td class="available">$35</td>
+              <td class="available">$35</td>
+              <td class="booked">Booked</td>
+              <td class="available">$35</td>
+              <td class="available">$35</td>
+              <td class="available">$45</td>
+              <td class="available">$45</td>
+            </tr>
+            <tr>
+              <td><span class="time-label">11:00</span></td>
+              <td class="available">$35</td>
+              <td class="booked">Booked</td>
+              <td class="available">$35</td>
+              <td class="available">$35</td>
+              <td class="booked">Booked</td>
+              <td class="available">$45</td>
+              <td class="available">$45</td>
+            </tr>
+            <tr>
+              <td><span class="time-label">12:00</span></td>
+              <td class="available">$35</td>
+              <td class="available">$35</td>
+              <td class="available">$35</td>
+              <td class="booked">Booked</td>
+              <td class="available">$35</td>
+              <td class="booked">Booked</td>
+              <td class="available">$45</td>
+            </tr>
+            <tr>
+              <td><span class="time-label">13:00</span></td>
+              <td class="available">$35</td>
+              <td class="available">$35</td>
+              <td class="booked">Booked</td>
+              <td class="available">$35</td>
+              <td class="available">$35</td>
+              <td class="available">$45</td>
+              <td class="booked">Booked</td>
+            </tr>
+            <tr>
+              <td><span class="time-label">14:00</span></td>
+              <td class="booked">Booked</td>
+              <td class="available">$35</td>
+              <td class="available">$35</td>
+              <td class="available">$35</td>
+              <td class="booked">Booked</td>
+              <td class="available">$45</td>
+              <td class="available">$45</td>
+            </tr>
+            <tr>
+              <td><span class="time-label">15:00</span></td>
+              <td class="available">$35</td>
+              <td class="booked">Booked</td>
+              <td class="available">$35</td>
+              <td class="booked">Booked</td>
+              <td class="available">$35</td>
+              <td class="booked">Booked</td>
+              <td class="available">$45</td>
+            </tr>
+            <tr>
+              <td><span class="time-label">16:00</span></td>
+              <td class="blocked">Programme</td>
+              <td class="blocked">Programme</td>
+              <td class="blocked">Programme</td>
+              <td class="blocked">Programme</td>
+              <td class="blocked">Programme</td>
+              <td class="available">$45</td>
+              <td class="available">$45</td>
+            </tr>
+            <tr>
+              <td><span class="time-label">17:00</span></td>
+              <td class="blocked">Programme</td>
+              <td class="available">$45</td>
+              <td class="blocked">Programme</td>
+              <td class="available">$45</td>
+              <td class="available">$45</td>
+              <td class="available">$45</td>
+              <td class="available">$45</td>
+            </tr>
+            <tr>
+              <td><span class="time-label">18:00</span></td>
+              <td class="available">$45</td>
+              <td class="available">$45</td>
+              <td class="available">$45</td>
+              <td class="booked">Booked</td>
+              <td class="available">$45</td>
+              <td class="booked">Booked</td>
+              <td class="available">$45</td>
+            </tr>
+            <tr>
+              <td><span class="time-label">19:00</span></td>
+              <td class="available">$45</td>
+              <td class="booked">Booked</td>
+              <td class="available">$45</td>
+              <td class="available">$45</td>
+              <td class="booked">Booked</td>
+              <td class="available">$45</td>
+              <td class="available">$45</td>
+            </tr>
+            <tr>
+              <td><span class="time-label">20:00</span></td>
+              <td class="available">$45</td>
+              <td class="available">$45</td>
+              <td class="booked">Booked</td>
+              <td class="available">$45</td>
+              <td class="available">$45</td>
+              <td class="available">$45</td>
+              <td class="booked">Booked</td>
+            </tr>
+            <tr>
+              <td><span class="time-label">21:00</span></td>
+              <td class="available">$45</td>
+              <td class="available">$45</td>
+              <td class="available">$45</td>
+              <td class="available">$45</td>
+              <td class="available">$45</td>
+              <td class="booked">Booked</td>
+              <td class="available">$45</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Selection Summary -->
+      <div id="bookingSummary" style="margin-top:24px;display:none;">
+        <div class="card">
+          <div class="card__body" style="display:flex;align-items:center;gap:24px;flex-wrap:wrap;">
+            <div style="flex:1;min-width:200px;">
+              <p style="font-size:13px;color:var(--text-muted);margin-bottom:4px;">Selected Time Slots</p>
+              <p style="font-size:15px;font-weight:600;" id="selectedSlots">None</p>
+            </div>
+            <div style="text-align:center;">
+              <p style="font-size:13px;color:var(--text-muted);">Duration</p>
+              <p style="font-size:18px;font-weight:700;color:var(--primary);" id="selectedDuration">0 hrs</p>
+            </div>
+            <div style="text-align:center;">
+              <p style="font-size:13px;color:var(--text-muted);">Total</p>
+              <p style="font-size:18px;font-weight:700;color:var(--primary);" id="selectedTotal">$0</p>
+            </div>
+            <button class="btn btn--primary" onclick="showModal('bookingModal');updateModalSummary();">Proceed to Book</button>
+          </div>
+        </div>
+      </div>
+
+      <p style="margin-top:16px;font-size:13px;color:var(--text-muted);text-align:center;">
+        <i class="fas fa-info-circle"></i> Click multiple consecutive slots in the same column (day) to book multiple hours. Click again to deselect.
+      </p>
+    </div>
+  </section>
+
+  <!-- BOOKING MODAL -->
+  <div id="bookingModal" class="modal-overlay">
+    <div class="modal">
+      <div class="modal__header">
+        <h3>Confirm Booking</h3>
+        <button class="modal__close">&times;</button>
+      </div>
+      <div style="margin-bottom:20px;padding:16px;background:#f8fafb;border-radius:var(--radius-sm);" id="modalBookingDetails">
+        <p style="font-size:14px;"><strong>Basketball Half Court A</strong></p>
+        <p style="font-size:13px;color:var(--text-light);" id="modalTimeSlot">44 Portage Road • Mon 16 Jun • 10:00–12:00 (2 hrs)</p>
+        <p style="font-size:16px;font-weight:700;color:var(--primary);margin-top:8px;" id="modalPrice">$70.00</p>
+      </div>
+      <form onsubmit="event.preventDefault();hideModal('bookingModal');showToast('Booking confirmed! Check your email.');">
+        <div class="form-group">
+          <label>Your Name</label>
+          <input type="text" class="form-control" placeholder="Full name" required>
+        </div>
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" class="form-control" placeholder="email@example.com" required>
+        </div>
+        <div class="form-group">
+          <label>Phone</label>
+          <input type="tel" class="form-control" placeholder="021 123 4567" required>
+        </div>
+        <div class="form-check" style="margin-bottom:20px;">
+          <input type="checkbox" id="memberCheck">
+          <label for="memberCheck" style="font-size:13px;">I am a community member (discount applied automatically)</label>
+        </div>
+        <button type="submit" class="btn btn--primary btn--lg btn--block" id="modalPayBtn">Confirm & Pay — $70.00</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div><div class="footer__brand">SYNERGY<span>.</span></div><p class="footer__desc">West Auckland's premier multi-sports centre.</p></div>
+        <div><h4>Quick Links</h4><a href="programs.html" class="footer__link">Programs</a><a href="venue-hire.html" class="footer__link">Venue Hire</a><a href="shop.html" class="footer__link">Shop</a><a href="contact.html" class="footer__link">Contact</a></div>
+        <div><h4>Programs</h4><a href="programs.html" class="footer__link">Afterschool Basketball</a><a href="programs.html" class="footer__link">Junior Badminton</a><a href="programs.html" class="footer__link">Holiday Camps</a></div>
+        <div><h4>Opening Hours</h4><p class="footer__desc">Mon–Sun 10am–10pm</p><div class="footer__social" style="margin-top:12px;"><a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-youtube"></i></a></div></div>
+      </div>
+      <div class="footer__bottom"><span>&copy; 2026 Synergy Sports Hub.</span><div style="display:flex;gap:16px;"><a href="#" class="footer__link">Terms</a><a href="#" class="footer__link">Privacy</a></div></div>
+    </div>
+  </footer>
+  <script src="assets/js/app.js"></script>
+  <script>
+    // Override default calendar behavior with multi-slot selection
+    (function() {
+      const days = ['Mon 16', 'Tue 17', 'Wed 18', 'Thu 19', 'Fri 20', 'Sat 21', 'Sun 22'];
+      const table = document.querySelector('.calendar-table');
+      const cells = table.querySelectorAll('td.available, td.selected');
+      let selectedCol = null; // Only allow selection within same day column
+
+      // Remove default calendar init behavior
+      document.querySelectorAll('.calendar-table td.available').forEach(cell => {
+        // Clone to remove old event listeners
+        const clone = cell.cloneNode(true);
+        cell.parentNode.replaceChild(clone, cell);
+      });
+
+      // Re-attach with multi-select logic
+      table.querySelectorAll('tbody td').forEach(cell => {
+        if (cell.classList.contains('available') || cell.classList.contains('selected')) {
+          cell.addEventListener('click', function() {
+            const colIndex = Array.from(this.parentNode.children).indexOf(this);
+            const rowIndex = Array.from(this.closest('tbody').children).indexOf(this.parentNode);
+
+            if (this.classList.contains('selected')) {
+              // Deselect: only if it's at the edge (first or last of selection)
+              this.classList.remove('selected');
+              this.classList.add('available');
+              this.textContent = this.dataset.price || '$35';
+            } else {
+              // Check if same column as existing selection
+              const currentSelected = table.querySelectorAll('td.selected');
+              if (currentSelected.length > 0) {
+                const firstSelCol = Array.from(currentSelected[0].parentNode.children).indexOf(currentSelected[0]);
+                if (firstSelCol !== colIndex) {
+                  // Different day — clear previous selection
+                  currentSelected.forEach(c => {
+                    c.classList.remove('selected');
+                    c.classList.add('available');
+                    c.textContent = c.dataset.price || '$35';
+                  });
+                } else {
+                  // Same day — check if consecutive
+                  const selectedRows = [];
+                  currentSelected.forEach(c => {
+                    selectedRows.push(Array.from(c.closest('tbody').children).indexOf(c.parentNode));
+                  });
+                  selectedRows.push(rowIndex);
+                  selectedRows.sort((a, b) => a - b);
+                  // Check no gaps (only blocked/booked between them is not OK)
+                  let consecutive = true;
+                  for (let i = selectedRows[0]; i <= selectedRows[selectedRows.length - 1]; i++) {
+                    const checkCell = table.querySelector(`tbody tr:nth-child(${i + 1}) td:nth-child(${colIndex + 1})`);
+                    if (checkCell && (checkCell.classList.contains('booked') || checkCell.classList.contains('blocked'))) {
+                      consecutive = false;
+                      break;
+                    }
+                  }
+                  if (!consecutive) {
+                    showToast('Please select consecutive available time slots');
+                    return;
+                  }
+                }
+              }
+
+              // Store original price in dataset
+              if (!this.dataset.price) {
+                this.dataset.price = this.textContent.trim();
+              }
+              this.classList.remove('available');
+              this.classList.add('selected');
+              this.textContent = '✓';
+            }
+
+            updateBookingSummary();
+          });
+
+          // Store price data
+          cell.dataset.price = cell.textContent.trim();
+        }
+      });
+
+      function updateBookingSummary() {
+        const selected = table.querySelectorAll('td.selected');
+        const summary = document.getElementById('bookingSummary');
+
+        if (selected.length === 0) {
+          summary.style.display = 'none';
+          return;
+        }
+
+        summary.style.display = 'block';
+
+        // Calculate total
+        let total = 0;
+        selected.forEach(c => {
+          const price = parseFloat(c.dataset.price.replace('$', '')) || 0;
+          total += price;
+        });
+
+        // Determine time range
+        const rows = [];
+        let col = null;
+        selected.forEach(c => {
+          const r = Array.from(c.closest('tbody').children).indexOf(c.parentNode);
+          col = Array.from(c.parentNode.children).indexOf(c);
+          rows.push(r);
+        });
+        rows.sort((a, b) => a - b);
+
+        const times = ['10:00', '11:00', '12:00', '13:00', '14:00', '15:00', '16:00', '17:00', '18:00', '19:00', '20:00', '21:00'];
+        const startTime = times[rows[0]] || '10:00';
+        const endTime = times[rows[rows.length - 1] + 1] || '22:00';
+        const dayName = days[col - 1] || 'Mon 16';
+
+        document.getElementById('selectedSlots').textContent = `${dayName} Jun • ${startTime}–${endTime}`;
+        document.getElementById('selectedDuration').textContent = `${selected.length} hr${selected.length > 1 ? 's' : ''}`;
+        document.getElementById('selectedTotal').textContent = `$${total.toFixed(0)}`;
+      }
+
+      window.updateModalSummary = function() {
+        const selected = table.querySelectorAll('td.selected');
+        if (selected.length === 0) return;
+
+        let total = 0;
+        selected.forEach(c => {
+          total += parseFloat(c.dataset.price.replace('$', '')) || 0;
+        });
+
+        const rows = [];
+        let col = null;
+        selected.forEach(c => {
+          const r = Array.from(c.closest('tbody').children).indexOf(c.parentNode);
+          col = Array.from(c.parentNode.children).indexOf(c);
+          rows.push(r);
+        });
+        rows.sort((a, b) => a - b);
+
+        const times = ['10:00', '11:00', '12:00', '13:00', '14:00', '15:00', '16:00', '17:00', '18:00', '19:00', '20:00', '21:00'];
+        const startTime = times[rows[0]] || '10:00';
+        const endTime = times[rows[rows.length - 1] + 1] || '22:00';
+        const dayName = days[col - 1] || 'Mon 16';
+        const court = document.getElementById('courtSelect').value;
+
+        document.getElementById('modalTimeSlot').textContent = `44 Portage Road • ${dayName} Jun • ${startTime}–${endTime} (${selected.length} hr${selected.length > 1 ? 's' : ''})`;
+        document.getElementById('modalPrice').textContent = `$${total.toFixed(2)}`;
+        document.getElementById('modalPayBtn').textContent = `Confirm & Pay — $${total.toFixed(2)}`;
+      };
+    })();
+  </script>
+</body>
+</html>

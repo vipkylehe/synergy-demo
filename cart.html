@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Cart — Synergy Sports Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">SYNERGY<span>.</span></a>
+      <div class="nav__links">
+        <a href="index.html" class="nav__link">Home</a>
+        <a href="about.html" class="nav__link">About Us</a>
+        <a href="programs.html" class="nav__link">Programs</a>
+        <a href="venue-hire.html" class="nav__link">Venue Hire</a>
+        <a href="shop.html" class="nav__link active">Shop</a>
+        <a href="news.html" class="nav__link">News</a>
+        <a href="contact.html" class="nav__link">Contact</a>
+      </div>
+      <div class="nav__actions">
+        <a href="cart.html" class="nav__cart"><i class="fas fa-shopping-bag"></i><span class="nav__cart-badge">2</span></a>
+        <a href="login.html" class="btn btn--primary btn--sm">Login</a>
+      </div>
+      <button class="nav__hamburger"><span></span></button>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <h1>Shopping Cart</h1>
+    <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><a href="shop.html">Shop</a><span>/</span><span>Cart</span></div>
+  </section>
+
+  <!-- CART -->
+  <section class="section">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:2fr 1fr;gap:32px;">
+        <!-- Cart Items -->
+        <div>
+          <!-- Programme Enrolments Section -->
+          <h3 style="margin-bottom:12px;font-size:16px;color:var(--primary);"><i class="fas fa-graduation-cap"></i> Programme Enrolments</h3>
+          <div class="card cart-item" data-price="200" data-type="programme" style="margin-bottom:12px;">
+            <div class="card__body" style="display:flex;align-items:center;gap:16px;">
+              <div style="width:56px;height:56px;background:linear-gradient(135deg,#f0f7fb,#e0f2fe);border-radius:var(--radius-sm);display:flex;align-items:center;justify-content:center;font-size:24px;">🏀</div>
+              <div style="flex:1;">
+                <h3 class="card__title" style="margin-bottom:2px;font-size:14px;">Basketball Intermediate — Full Term</h3>
+                <p style="font-size:12px;color:var(--text-muted);">Child: Emma Wilson · Mon & Wed 5:00pm · T2 2026</p>
+              </div>
+              <span class="cart-item__total" style="font-weight:700;min-width:60px;text-align:right;">$200.00</span>
+              <button class="btn btn--ghost btn--icon" onclick="this.closest('.cart-item').remove();applyFamilyDiscount();"><i class="fas fa-trash" style="font-size:14px;color:#dc2626;"></i></button>
+            </div>
+          </div>
+          <div class="card cart-item" data-price="200" data-type="programme" style="margin-bottom:12px;">
+            <div class="card__body" style="display:flex;align-items:center;gap:16px;">
+              <div style="width:56px;height:56px;background:linear-gradient(135deg,#f0f7fb,#e0f2fe);border-radius:var(--radius-sm);display:flex;align-items:center;justify-content:center;font-size:24px;">🏸</div>
+              <div style="flex:1;">
+                <h3 class="card__title" style="margin-bottom:2px;font-size:14px;">Badminton Junior — Full Term</h3>
+                <p style="font-size:12px;color:var(--text-muted);">Child: Emma Wilson · Tue & Thu 4:00pm · T2 2026</p>
+              </div>
+              <span class="cart-item__total" style="font-weight:700;min-width:60px;text-align:right;">$200.00</span>
+              <button class="btn btn--ghost btn--icon" onclick="this.closest('.cart-item').remove();applyFamilyDiscount();"><i class="fas fa-trash" style="font-size:14px;color:#dc2626;"></i></button>
+            </div>
+          </div>
+          <div class="card cart-item" data-price="180" data-type="programme" style="margin-bottom:12px;">
+            <div class="card__body" style="display:flex;align-items:center;gap:16px;">
+              <div style="width:56px;height:56px;background:linear-gradient(135deg,#f0f7fb,#e0f2fe);border-radius:var(--radius-sm);display:flex;align-items:center;justify-content:center;font-size:24px;">🏀</div>
+              <div style="flex:1;">
+                <h3 class="card__title" style="margin-bottom:2px;font-size:14px;">Basketball Beginners — Full Term</h3>
+                <p style="font-size:12px;color:var(--text-muted);">Child: Liam Wilson · Mon & Wed 4:00pm · T2 2026</p>
+              </div>
+              <span class="cart-item__total" style="font-weight:700;min-width:60px;text-align:right;">$180.00</span>
+              <button class="btn btn--ghost btn--icon" onclick="this.closest('.cart-item').remove();applyFamilyDiscount();"><i class="fas fa-trash" style="font-size:14px;color:#dc2626;"></i></button>
+            </div>
+          </div>
+
+          <!-- Family Discount Banner -->
+          <div id="familyDiscountBanner" style="background:linear-gradient(135deg,#dcfce7 0%,#f0fdf4 100%);border:1px solid #86efac;border-radius:var(--radius-sm);padding:14px 16px;margin-bottom:24px;">
+            <div style="display:flex;align-items:flex-start;gap:12px;">
+              <i class="fas fa-tag" style="color:#16a34a;font-size:18px;margin-top:2px;"></i>
+              <div style="flex:1;">
+                <strong style="font-size:13px;color:#15803d;">Family Discount Applied!</strong>
+                <div id="discountBreakdown" style="font-size:12px;color:#166534;margin-top:6px;line-height:1.6;"></div>
+              </div>
+              <span id="discountTotal" style="font-weight:700;color:#16a34a;font-size:16px;">-$47.00</span>
+            </div>
+          </div>
+
+          <!-- Other Items Section -->
+          <h3 style="margin-bottom:12px;font-size:16px;color:var(--text-dark);"><i class="fas fa-shopping-bag"></i> Other Items</h3>
+          <div class="card cart-item" data-price="60" data-type="product" style="margin-bottom:12px;">
+            <div class="card__body" style="display:flex;align-items:center;gap:16px;">
+              <div style="width:56px;height:56px;background:#f0f7fb;border-radius:var(--radius-sm);display:flex;align-items:center;justify-content:center;font-size:24px;">🎟️</div>
+              <div style="flex:1;">
+                <h3 class="card__title" style="margin-bottom:2px;font-size:14px;">10-Pass Card</h3>
+                <p style="font-size:12px;color:var(--text-muted);">Basketball / Table Tennis entry</p>
+              </div>
+              <div class="qty">
+                <button class="qty-minus">−</button>
+                <input type="number" value="1" min="1">
+                <button class="qty-plus">+</button>
+              </div>
+              <span class="cart-item__total" style="font-weight:700;min-width:60px;text-align:right;">$60.00</span>
+              <button class="btn btn--ghost btn--icon" onclick="this.closest('.cart-item').remove();applyFamilyDiscount();"><i class="fas fa-trash" style="font-size:14px;color:#dc2626;"></i></button>
+            </div>
+          </div>
+
+          <a href="shop.html" class="btn btn--ghost" style="margin-top:12px;"><i class="fas fa-arrow-left"></i> Continue Shopping</a>
+        </div>
+        <!-- Summary -->
+        <div>
+          <div class="card" style="position:sticky;top:calc(var(--nav-height) + 24px);">
+            <div class="card__body">
+              <h3 style="margin-bottom:20px;">Order Summary</h3>
+              <div style="display:flex;justify-content:space-between;margin-bottom:8px;font-size:14px;">
+                <span style="color:var(--text-light);">Programme Enrolments (<span id="enrolCount">3</span>)</span>
+                <span id="enrolSubtotal">$580.00</span>
+              </div>
+              <div style="display:flex;justify-content:space-between;margin-bottom:8px;font-size:14px;" id="discountLine">
+                <span style="color:#16a34a;"><i class="fas fa-tag"></i> Family Discount</span>
+                <span style="color:#16a34a;" id="discountAmount">-$47.00</span>
+              </div>
+              <div style="display:flex;justify-content:space-between;margin-bottom:8px;font-size:14px;">
+                <span style="color:var(--text-light);">Other Items</span>
+                <span id="otherSubtotal">$60.00</span>
+              </div>
+              <div style="display:flex;justify-content:space-between;margin-bottom:8px;font-size:14px;">
+                <span style="color:var(--text-light);">Shipping</span>
+                <span>Free</span>
+              </div>
+              <hr class="divider">
+              <div style="display:flex;justify-content:space-between;font-size:18px;font-weight:700;">
+                <span>Total</span>
+                <span id="cartTotal" style="color:var(--primary);">$593.00</span>
+              </div>
+              <p style="font-size:11px;color:var(--text-muted);margin-top:8px;"><i class="fas fa-info-circle"></i> Family discount: 10% off 2nd enrolment, 15% off 3rd+</p>
+              <a href="checkout.html" class="btn btn--primary btn--lg btn--block" style="margin-top:20px;">Proceed to Checkout</a>
+              <div style="margin-top:16px;text-align:center;">
+                <div class="form-group" style="margin-bottom:8px;">
+                  <div style="display:flex;gap:8px;">
+                    <input type="text" class="form-control" placeholder="Promo code" style="font-size:13px;">
+                    <button class="btn btn--outline btn--sm">Apply</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div><div class="footer__brand">SYNERGY<span>.</span></div><p class="footer__desc">West Auckland's premier multi-sports centre.</p></div>
+        <div><h4>Quick Links</h4><a href="programs.html" class="footer__link">Programs</a><a href="venue-hire.html" class="footer__link">Venue Hire</a><a href="shop.html" class="footer__link">Shop</a><a href="contact.html" class="footer__link">Contact</a></div>
+        <div><h4>Programs</h4><a href="programs.html" class="footer__link">Afterschool Basketball</a><a href="programs.html" class="footer__link">Junior Badminton</a><a href="programs.html" class="footer__link">Holiday Camps</a></div>
+        <div><h4>Opening Hours</h4><p class="footer__desc">Mon–Sun 10am–10pm</p></div>
+      </div>
+      <div class="footer__bottom"><span>&copy; 2026 Synergy Sports Hub.</span><div style="display:flex;gap:16px;"><a href="#" class="footer__link">Terms</a><a href="#" class="footer__link">Privacy</a></div></div>
+    </div>
+  </footer>
+  <script src="assets/js/app.js"></script>
+  <script>
+    /**
+     * Family Discount Logic
+     * Rule: Based on TOTAL number of programme enrolments per family (across all programmes & children)
+     * - 1st enrolment: full price
+     * - 2nd enrolment: 10% off
+     * - 3rd+ enrolment: 15% off
+     * Sorted by price descending — cheapest items get discounted first (customer-friendly: biggest saving)
+     */
+    function applyFamilyDiscount() {
+      const programmeItems = document.querySelectorAll('.cart-item[data-type="programme"]');
+      const otherItems = document.querySelectorAll('.cart-item[data-type="product"]');
+
+      // Collect programme prices (sorted descending so full price goes to highest)
+      const prices = [];
+      programmeItems.forEach(item => {
+        prices.push(parseFloat(item.dataset.price) || 0);
+      });
+      prices.sort((a, b) => b - a); // highest first → they stay full price
+
+      let enrolSubtotal = 0;
+      let totalDiscount = 0;
+      const breakdownLines = [];
+
+      prices.forEach((price, i) => {
+        enrolSubtotal += price;
+        if (i === 0) {
+          breakdownLines.push(`Enrolment ${i + 1}: $${price.toFixed(0)} (full price)`);
+        } else if (i === 1) {
+          const disc = price * 0.10;
+          totalDiscount += disc;
+          breakdownLines.push(`Enrolment ${i + 1}: $${price.toFixed(0)} – 10% = <strong>−$${disc.toFixed(0)}</strong>`);
+        } else {
+          const disc = price * 0.15;
+          totalDiscount += disc;
+          breakdownLines.push(`Enrolment ${i + 1}: $${price.toFixed(0)} – 15% = <strong>−$${disc.toFixed(0)}</strong>`);
+        }
+      });
+
+      // Other items subtotal
+      let otherTotal = 0;
+      otherItems.forEach(item => {
+        const price = parseFloat(item.dataset.price) || 0;
+        const qtyEl = item.querySelector('input[type="number"]');
+        const qty = qtyEl ? parseInt(qtyEl.value) : 1;
+        otherTotal += price * qty;
+      });
+
+      // Grand total
+      const grandTotal = enrolSubtotal - totalDiscount + otherTotal;
+
+      // Update Summary UI
+      document.getElementById('enrolCount').textContent = prices.length;
+      document.getElementById('enrolSubtotal').textContent = `$${enrolSubtotal.toFixed(2)}`;
+      document.getElementById('discountAmount').textContent = `-$${totalDiscount.toFixed(2)}`;
+      document.getElementById('otherSubtotal').textContent = `$${otherTotal.toFixed(2)}`;
+      document.getElementById('cartTotal').textContent = `$${grandTotal.toFixed(2)}`;
+
+      // Discount line visibility
+      const discountLine = document.getElementById('discountLine');
+      discountLine.style.display = totalDiscount > 0 ? 'flex' : 'none';
+
+      // Family Discount Banner
+      const banner = document.getElementById('familyDiscountBanner');
+      if (totalDiscount > 0) {
+        banner.style.display = 'block';
+        document.getElementById('discountBreakdown').innerHTML = breakdownLines.join('<br>');
+        document.getElementById('discountTotal').textContent = `-$${totalDiscount.toFixed(2)}`;
+      } else {
+        banner.style.display = 'none';
+      }
+    }
+
+    // Override the default updateCartTotals to use family discount
+    window.updateCartTotals = applyFamilyDiscount;
+
+    // Also update when qty changes
+    document.querySelectorAll('.qty-minus, .qty-plus').forEach(btn => {
+      btn.addEventListener('click', () => setTimeout(applyFamilyDiscount, 50));
+    });
+    document.querySelectorAll('.qty input').forEach(input => {
+      input.addEventListener('change', applyFamilyDiscount);
+    });
+
+    // Initial calculation
+    applyFamilyDiscount();
+  </script>
+</body>
+</html>

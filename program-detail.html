@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Basketball Intermediate — Synergy Sports Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">SYNERGY<span>.</span></a>
+      <div class="nav__links">
+        <a href="index.html" class="nav__link">Home</a>
+        <a href="about.html" class="nav__link">About Us</a>
+        <a href="programs.html" class="nav__link active">Programs</a>
+        <a href="venue-hire.html" class="nav__link">Venue Hire</a>
+        <a href="shop.html" class="nav__link">Shop</a>
+        <a href="news.html" class="nav__link">News</a>
+        <a href="contact.html" class="nav__link">Contact</a>
+      </div>
+      <div class="nav__actions">
+        <a href="cart.html" class="nav__cart"><i class="fas fa-shopping-bag"></i><span class="nav__cart-badge">2</span></a>
+        <a href="login.html" class="btn btn--primary btn--sm">Login</a>
+      </div>
+      <button class="nav__hamburger"><span></span></button>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <h1>Basketball — Intermediate</h1>
+    <p>Term 2, 2026 · Mon & Wed 5:00–6:30pm</p>
+    <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><a href="programs.html">Programs</a><span>/</span><span>Basketball Intermediate</span></div>
+  </section>
+
+  <!-- DETAIL -->
+  <section class="section">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:2fr 1fr;gap:48px;">
+        <!-- Left: Info -->
+        <div>
+          <img src="https://synergysports.co.nz/wp-content/uploads/2020/09/senior-basketball-1024x768.jpg" alt="Basketball" style="border-radius:var(--radius);margin-bottom:24px;width:100%;">
+          <h2 style="margin-bottom:16px;">Programme Overview</h2>
+          <p style="color:var(--text-light);margin-bottom:16px;">This intermediate basketball coaching programme is designed for players aged 10–15 who have basic dribbling and shooting skills and want to take their game to the next level. Our experienced coaches focus on team play, offensive and defensive strategies, and match-play scenarios.</p>
+          <h3 style="margin:24px 0 12px;">What You Will Learn</h3>
+          <ul style="color:var(--text-light);padding-left:20px;list-style:disc;">
+            <li>Advanced ball handling and court awareness</li>
+            <li>Offensive plays: pick and roll, fast break, motion offence</li>
+            <li>Defensive fundamentals: help defence, closeouts, transitions</li>
+            <li>Game situation drills and scrimmages</li>
+            <li>Fitness and conditioning for basketball</li>
+          </ul>
+          <h3 style="margin:24px 0 12px;">What to Bring</h3>
+          <ul style="color:var(--text-light);padding-left:20px;list-style:disc;">
+            <li>Indoor court shoes (non-marking soles)</li>
+            <li>Water bottle</li>
+            <li>Comfortable athletic clothing</li>
+          </ul>
+          <h3 style="margin:24px 0 12px;">Coach</h3>
+          <div style="display:flex;align-items:center;gap:16px;">
+            <div class="avatar" style="width:48px;height:48px;font-size:18px;">MT</div>
+            <div>
+              <strong>Mike Thompson</strong><br>
+              <span style="font-size:13px;color:var(--text-muted);">BBNZ Level 2 Coach • 8 years experience</span>
+            </div>
+          </div>
+        </div>
+        <!-- Right: Enrol Card -->
+        <div>
+          <div class="card" style="position:sticky;top:calc(var(--nav-height) + 24px);">
+            <div class="card__body">
+              <h3 style="margin-bottom:16px;">Enrolment</h3>
+              <div style="font-size:13px;color:var(--text-light);margin-bottom:16px;">
+                <p><strong>Schedule:</strong> Mon & Wed 5:00–6:30pm</p>
+                <p><strong>Ages:</strong> 10–15 years</p>
+                <p><strong>Venue:</strong> 44 Portage Road</p>
+                <p><strong>Term:</strong> 28 Apr – 4 Jul (10 weeks, 20 sessions)</p>
+                <p><strong>Spots left:</strong> <span style="color:#16a34a;font-weight:600;">6 of 20</span></p>
+              </div>
+
+              <hr class="divider" style="margin:12px 0;">
+
+              <!-- Enrolment Type -->
+              <div class="form-group">
+                <label style="margin-bottom:10px;font-size:14px;font-weight:700;">Enrolment Type</label>
+                <div style="display:flex;flex-direction:column;gap:8px;" id="enrolType">
+                  <label style="display:flex;align-items:center;gap:10px;padding:12px 14px;border:2px solid var(--primary);border-radius:var(--radius-sm);cursor:pointer;background:rgba(15,76,117,.03);">
+                    <input type="radio" name="enrolType" value="term" checked onchange="updateEnrolPrice()">
+                    <div style="flex:1;">
+                      <strong style="font-size:14px;">Full Term</strong>
+                      <p style="font-size:12px;color:var(--text-muted);margin-top:2px;">All 20 sessions (Mon & Wed)</p>
+                    </div>
+                    <span style="font-weight:700;color:var(--primary);">$200</span>
+                  </label>
+                  <label style="display:flex;align-items:center;gap:10px;padding:12px 14px;border:2px solid var(--border);border-radius:var(--radius-sm);cursor:pointer;">
+                    <input type="radio" name="enrolType" value="sessions" onchange="updateEnrolPrice()">
+                    <div style="flex:1;">
+                      <strong style="font-size:14px;">Individual Sessions</strong>
+                      <p style="font-size:12px;color:var(--text-muted);margin-top:2px;">Choose specific sessions</p>
+                    </div>
+                    <span style="font-weight:700;color:var(--primary);">$15/session</span>
+                  </label>
+                </div>
+              </div>
+
+              <!-- Session picker (shown when Individual selected) -->
+              <div id="sessionPicker" style="display:none;margin-bottom:16px;">
+                <label style="font-size:13px;font-weight:600;display:block;margin-bottom:8px;">Select Sessions</label>
+                <div style="max-height:160px;overflow-y:auto;border:1px solid var(--border);border-radius:var(--radius-sm);padding:8px;">
+                  <label class="form-check" style="padding:6px 0;border-bottom:1px solid var(--border);"><input type="checkbox" checked onchange="updateEnrolPrice()"><span style="font-size:12px;">Mon 28 Apr 5:00pm</span></label>
+                  <label class="form-check" style="padding:6px 0;border-bottom:1px solid var(--border);"><input type="checkbox" checked onchange="updateEnrolPrice()"><span style="font-size:12px;">Wed 30 Apr 5:00pm</span></label>
+                  <label class="form-check" style="padding:6px 0;border-bottom:1px solid var(--border);"><input type="checkbox" onchange="updateEnrolPrice()"><span style="font-size:12px;">Mon 5 May 5:00pm</span></label>
+                  <label class="form-check" style="padding:6px 0;border-bottom:1px solid var(--border);"><input type="checkbox" onchange="updateEnrolPrice()"><span style="font-size:12px;">Wed 7 May 5:00pm</span></label>
+                  <label class="form-check" style="padding:6px 0;border-bottom:1px solid var(--border);"><input type="checkbox" onchange="updateEnrolPrice()"><span style="font-size:12px;">Mon 12 May 5:00pm</span></label>
+                  <label class="form-check" style="padding:6px 0;border-bottom:1px solid var(--border);"><input type="checkbox" onchange="updateEnrolPrice()"><span style="font-size:12px;">Wed 14 May 5:00pm</span></label>
+                  <label class="form-check" style="padding:6px 0;border-bottom:1px solid var(--border);"><input type="checkbox" onchange="updateEnrolPrice()"><span style="font-size:12px;">Mon 19 May 5:00pm</span></label>
+                  <label class="form-check" style="padding:6px 0;"><input type="checkbox" onchange="updateEnrolPrice()"><span style="font-size:12px;">Wed 21 May 5:00pm</span></label>
+                </div>
+                <p style="font-size:11px;color:var(--text-muted);margin-top:6px;">Scroll to see all dates. Tick the sessions you want.</p>
+              </div>
+
+              <hr class="divider" style="margin:12px 0;">
+
+              <!-- Children -->
+              <form onsubmit="event.preventDefault();showToast('Added to cart! Family discount applied at checkout.');setTimeout(()=>window.location.href='cart.html',1500);">
+                <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;">
+                  <label style="font-size:14px;font-weight:700;">Children</label>
+                  <button type="button" class="btn btn--outline btn--sm" onclick="addChild()"><i class="fas fa-plus"></i> Add Child</button>
+                </div>
+
+                <div id="childrenList">
+                  <!-- Child 1 -->
+                  <div class="child-entry" style="border:1px solid var(--border);border-radius:var(--radius-sm);padding:14px;margin-bottom:12px;">
+                    <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;">
+                      <span style="font-size:13px;font-weight:600;color:var(--primary);">Child 1</span>
+                    </div>
+                    <div class="form-group" style="margin-bottom:10px;">
+                      <label>Name</label>
+                      <input type="text" class="form-control" placeholder="Full name" required>
+                    </div>
+                    <div class="form-group" style="margin-bottom:0;">
+                      <label>Date of Birth</label>
+                      <input type="date" class="form-control" required>
+                    </div>
+                  </div>
+                </div>
+
+                <hr class="divider" style="margin:16px 0;">
+
+                <!-- Parent Info -->
+                <div class="form-group">
+                  <label>Parent/Guardian Email</label>
+                  <input type="email" class="form-control" placeholder="parent@email.com" required>
+                </div>
+                <div class="form-group">
+                  <label>Phone</label>
+                  <input type="tel" class="form-control" placeholder="021 123 4567" required>
+                </div>
+                <div class="form-group">
+                  <label>Medical/Allergy Notes</label>
+                  <textarea class="form-control" rows="2" placeholder="Any medical or allergy info for your children"></textarea>
+                </div>
+
+                <!-- Price Summary -->
+                <div style="background:#f8fafb;border-radius:var(--radius-sm);padding:14px;margin-bottom:16px;">
+                  <div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:6px;">
+                    <span style="color:var(--text-light);" id="enrolSummaryLabel">Full Term × 1 child</span>
+                    <span id="enrolSubtotal">$200.00</span>
+                  </div>
+                  <hr class="divider" style="margin:8px 0;">
+                  <div style="display:flex;justify-content:space-between;font-weight:700;font-size:16px;">
+                    <span>Total</span>
+                    <span style="color:var(--primary);" id="enrolTotal">$200.00</span>
+                  </div>
+                </div>
+
+                <!-- Family Discount Info Banner -->
+                <div style="background:linear-gradient(135deg,#f0f7fb 0%,#dcfce7 100%);border-radius:var(--radius-sm);padding:14px;margin-bottom:16px;border:1px solid #bbf7d0;">
+                  <div style="display:flex;align-items:flex-start;gap:10px;">
+                    <i class="fas fa-gift" style="color:#16a34a;margin-top:2px;"></i>
+                    <div>
+                      <strong style="font-size:13px;color:#15803d;">Family Discount</strong>
+                      <p style="font-size:12px;color:var(--text-light);margin-top:4px;line-height:1.5;">
+                        Enrolling in multiple programmes? <strong>Save 10%</strong> on your 2nd enrolment, <strong>15% off</strong> 3rd and beyond — across <em>all</em> programmes and children in your family. Discount automatically applied in cart.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <button type="submit" class="btn btn--primary btn--lg btn--block" id="enrolBtn"><i class="fas fa-cart-plus"></i> Add to Cart — $200.00</button>
+              </form>
+              <p style="font-size:11px;color:var(--text-muted);margin-top:12px;text-align:center;">Payment processed securely via Stripe</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div><div class="footer__brand">SYNERGY<span>.</span></div><p class="footer__desc">West Auckland's premier multi-sports centre.</p></div>
+        <div><h4>Quick Links</h4><a href="programs.html" class="footer__link">Programs</a><a href="venue-hire.html" class="footer__link">Venue Hire</a><a href="shop.html" class="footer__link">Shop</a><a href="contact.html" class="footer__link">Contact</a></div>
+        <div><h4>Programs</h4><a href="programs.html" class="footer__link">Afterschool Basketball</a><a href="programs.html" class="footer__link">Junior Badminton</a><a href="programs.html" class="footer__link">Volleyball Club</a></div>
+        <div><h4>Opening Hours</h4><p class="footer__desc">Mon–Sun 10:00am–10:00pm</p><div class="footer__social" style="margin-top:12px;"><a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-youtube"></i></a></div></div>
+      </div>
+      <div class="footer__bottom"><span>&copy; 2026 Synergy Sports Hub.</span><div style="display:flex;gap:16px;"><a href="#" class="footer__link">Terms</a><a href="#" class="footer__link">Privacy</a></div></div>
+    </div>
+  </footer>
+  <script src="assets/js/app.js"></script>
+  <script>
+    // Enrolment logic — no discount here, discount is applied at Cart level
+    const TERM_PRICE = 200;
+    const SESSION_PRICE = 15;
+    let childCount = 1;
+
+    function updateEnrolPrice() {
+      const isTermType = document.querySelector('input[name="enrolType"]:checked').value === 'term';
+      const sessionPicker = document.getElementById('sessionPicker');
+
+      // Show/hide session picker
+      sessionPicker.style.display = isTermType ? 'none' : 'block';
+
+      // Style radio labels
+      document.querySelectorAll('#enrolType label').forEach(l => {
+        l.style.borderColor = 'var(--border)';
+        l.style.background = 'transparent';
+      });
+      const checkedLabel = document.querySelector('input[name="enrolType"]:checked').closest('label');
+      checkedLabel.style.borderColor = 'var(--primary)';
+      checkedLabel.style.background = 'rgba(15,76,117,.03)';
+
+      // Calculate base price per child (no discount applied here)
+      let basePerChild;
+      if (isTermType) {
+        basePerChild = TERM_PRICE;
+      } else {
+        const checked = sessionPicker.querySelectorAll('input[type="checkbox"]:checked').length;
+        basePerChild = checked * SESSION_PRICE;
+      }
+
+      // Total = base × number of children (no discount on this page)
+      const total = basePerChild * childCount;
+
+      // Update UI
+      const typeLabel = isTermType ? 'Full Term' : `${sessionPicker.querySelectorAll('input[type="checkbox"]:checked').length} sessions`;
+      document.getElementById('enrolSummaryLabel').textContent = `${typeLabel} × ${childCount} child${childCount > 1 ? 'ren' : ''}`;
+      document.getElementById('enrolSubtotal').textContent = `$${total.toFixed(2)}`;
+      document.getElementById('enrolTotal').textContent = `$${total.toFixed(2)}`;
+      document.getElementById('enrolBtn').innerHTML = `<i class="fas fa-cart-plus"></i> Add to Cart — $${total.toFixed(2)}`;
+    }
+
+    function addChild() {
+      childCount++;
+      const list = document.getElementById('childrenList');
+      const entry = document.createElement('div');
+      entry.className = 'child-entry';
+      entry.style.cssText = 'border:1px solid var(--border);border-radius:var(--radius-sm);padding:14px;margin-bottom:12px;';
+      entry.innerHTML = `
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;">
+          <span style="font-size:13px;font-weight:600;color:var(--primary);">Child ${childCount}</span>
+          <button type="button" class="btn btn--ghost btn--sm" onclick="removeChild(this)" style="color:#dc2626;padding:4px 8px;"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="form-group" style="margin-bottom:10px;">
+          <label>Name</label>
+          <input type="text" class="form-control" placeholder="Full name" required>
+        </div>
+        <div class="form-group" style="margin-bottom:0;">
+          <label>Date of Birth</label>
+          <input type="date" class="form-control" required>
+        </div>
+      `;
+      list.appendChild(entry);
+      updateEnrolPrice();
+    }
+
+    function removeChild(btn) {
+      btn.closest('.child-entry').remove();
+      childCount--;
+      // Re-number
+      document.querySelectorAll('.child-entry').forEach((el, i) => {
+        el.querySelector('span').textContent = `Child ${i + 1}`;
+      });
+      updateEnrolPrice();
+    }
+
+    // Init
+    updateEnrolPrice();
+  </script>
+</body>
+</html>

@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Programs — Synergy Sports Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">SYNERGY<span>.</span></a>
+      <div class="nav__links">
+        <a href="index.html" class="nav__link">Home</a>
+        <a href="about.html" class="nav__link">About Us</a>
+        <a href="programs.html" class="nav__link active">Programs</a>
+        <a href="venue-hire.html" class="nav__link">Venue Hire</a>
+        <a href="shop.html" class="nav__link">Shop</a>
+        <a href="news.html" class="nav__link">News</a>
+        <a href="contact.html" class="nav__link">Contact</a>
+      </div>
+      <div class="nav__actions">
+        <a href="cart.html" class="nav__cart"><i class="fas fa-shopping-bag"></i><span class="nav__cart-badge">2</span></a>
+        <a href="login.html" class="btn btn--primary btn--sm">Login</a>
+      </div>
+      <button class="nav__hamburger"><span></span></button>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <h1>Programmes</h1>
+    <p>Afterschool coaching, holiday camps & community sports for all ages</p>
+    <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Programs</span></div>
+  </section>
+
+  <!-- TABS + CONTENT -->
+  <section class="section">
+    <div class="container">
+      <!-- Tabs -->
+      <div class="tabs">
+        <div class="tab active" data-tab="afterschool">Afterschool Programs</div>
+        <div class="tab" data-tab="holiday">Holiday Programmes</div>
+        <div class="tab" data-tab="community">Community Sessions</div>
+      </div>
+
+      <!-- Afterschool -->
+      <div id="afterschool" class="tab-content active">
+        <div class="filter-bar">
+          <select>
+            <option>All Sports</option>
+            <option>Basketball</option>
+            <option>Badminton</option>
+            <option>Volleyball</option>
+            <option>Table Tennis</option>
+            <option>Pickleball</option>
+          </select>
+          <select>
+            <option>All Age Groups</option>
+            <option>5-8 years</option>
+            <option>9-12 years</option>
+            <option>13-17 years</option>
+            <option>Adults</option>
+          </select>
+          <select>
+            <option>All Days</option>
+            <option>Monday</option>
+            <option>Tuesday</option>
+            <option>Wednesday</option>
+            <option>Thursday</option>
+            <option>Friday</option>
+            <option>Saturday</option>
+          </select>
+        </div>
+        <div class="grid grid--3">
+          <div class="card">
+            <img class="card__img" src="https://synergysports.co.nz/wp-content/uploads/2020/09/senior-basketball-1024x768.jpg" alt="Basketball">
+            <div class="card__body">
+              <span class="card__badge card__badge--open">Open</span>
+              <h3 class="card__title">Basketball — Intermediate</h3>
+              <p class="card__text">Mon & Wed 5:00–6:30pm • Ages 10–15</p>
+              <p class="card__text">Coach: Mike T. | 44 Portage Rd</p>
+              <div style="display:flex;align-items:center;justify-content:space-between;margin-top:12px;">
+                <span class="card__price">$200/term</span>
+                <a href="program-detail.html" class="btn btn--primary btn--sm">View & Enrol</a>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img class="card__img" src="https://synergysports.co.nz/wp-content/uploads/2020/10/IMG_20181229_163628-1024x768.jpg" alt="Badminton">
+            <div class="card__body">
+              <span class="card__badge card__badge--open">Open</span>
+              <h3 class="card__title">Badminton — Junior Club</h3>
+              <p class="card__text">Saturday 10:00–11:30am • Ages 5–12</p>
+              <p class="card__text">Coach: Sarah L. | 38 Portage Rd</p>
+              <div style="display:flex;align-items:center;justify-content:space-between;margin-top:12px;">
+                <span class="card__price">$200/term</span>
+                <a href="program-detail.html" class="btn btn--primary btn--sm">View & Enrol</a>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img class="card__img" src="https://synergysports.co.nz/wp-content/uploads/2020/09/portfolio-img-03-1024x768.jpg" alt="Volleyball">
+            <div class="card__body">
+              <span class="card__badge card__badge--open">Open</span>
+              <h3 class="card__title">Volleyball — Senior Social</h3>
+              <p class="card__text">Tue & Thu 7:00–8:30pm • Ages 16+</p>
+              <p class="card__text">Coach: Jason W. | 36 Portage Rd</p>
+              <div style="display:flex;align-items:center;justify-content:space-between;margin-top:12px;">
+                <span class="card__price">$180/term</span>
+                <a href="program-detail.html" class="btn btn--primary btn--sm">View & Enrol</a>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img class="card__img" src="https://synergysports.co.nz/wp-content/uploads/2020/10/IMG_20191224_163132-1024x768.jpg" alt="Table Tennis">
+            <div class="card__body">
+              <span class="card__badge card__badge--open">Open</span>
+              <h3 class="card__title">Table Tennis — Beginner</h3>
+              <p class="card__text">Friday 4:00–5:30pm • Ages 8–14</p>
+              <p class="card__text">Coach: Daniel C. | 44 Portage Rd</p>
+              <div style="display:flex;align-items:center;justify-content:space-between;margin-top:12px;">
+                <span class="card__price">$150/term</span>
+                <a href="program-detail.html" class="btn btn--primary btn--sm">View & Enrol</a>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img class="card__img" src="https://synergysports.co.nz/wp-content/uploads/2020/09/senior-basketball-1024x768.jpg" alt="Basketball Jr">
+            <div class="card__body">
+              <span class="card__badge card__badge--full">Full</span>
+              <h3 class="card__title">Basketball — Junior Stars</h3>
+              <p class="card__text">Tue 4:00–5:00pm • Ages 5–8</p>
+              <p class="card__text">Coach: Mike T. | 44 Portage Rd</p>
+              <div style="display:flex;align-items:center;justify-content:space-between;margin-top:12px;">
+                <span class="card__price">$120/term</span>
+                <a href="program-detail.html" class="btn btn--outline btn--sm">Join Waitlist</a>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img class="card__img" src="https://synergysports.co.nz/wp-content/uploads/2020/10/IMG_20181229_163628-1024x768.jpg" alt="Pickleball">
+            <div class="card__body">
+              <span class="card__badge card__badge--coming">Coming Soon</span>
+              <h3 class="card__title">Pickleball — Adult Social</h3>
+              <p class="card__text">Wed 7:30–9:00pm • Ages 18+</p>
+              <p class="card__text">Coach: TBC | 44 Portage Rd</p>
+              <div style="display:flex;align-items:center;justify-content:space-between;margin-top:12px;">
+                <span class="card__price">$160/term</span>
+                <a href="programs.html" class="btn btn--outline btn--sm">Notify Me</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Holiday -->
+      <div id="holiday" class="tab-content">
+        <div class="grid grid--3">
+          <div class="card">
+            <img class="card__img" src="https://synergysports.co.nz/wp-content/uploads/2020/09/holiday-program-1024x768.jpg" alt="Holiday Camp">
+            <div class="card__body">
+              <span class="card__badge card__badge--open">Open</span>
+              <h3 class="card__title">Multi-Sports Holiday Camp</h3>
+              <p class="card__text">July 7–18 • Mon–Fri 9:00am–3:00pm</p>
+              <p class="card__text">Ages 5–14 | 44 Portage Rd</p>
+              <div style="display:flex;align-items:center;justify-content:space-between;margin-top:12px;">
+                <span class="card__price">$55/day</span>
+                <a href="program-detail.html" class="btn btn--primary btn--sm">Register</a>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img class="card__img" src="https://synergysports.co.nz/wp-content/uploads/2020/09/senior-basketball-1024x768.jpg" alt="Basketball Intensive">
+            <div class="card__body">
+              <span class="card__badge card__badge--open">Open</span>
+              <h3 class="card__title">Basketball Intensive Camp</h3>
+              <p class="card__text">July 7–11 • 9:00am–4:00pm</p>
+              <p class="card__text">Ages 10–17 | 44 Portage Rd</p>
+              <div style="display:flex;align-items:center;justify-content:space-between;margin-top:12px;">
+                <span class="card__price">$65/day</span>
+                <a href="program-detail.html" class="btn btn--primary btn--sm">Register</a>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img class="card__img" src="https://synergysports.co.nz/wp-content/uploads/2020/10/IMG_20181229_163628-1024x768.jpg" alt="Badminton Camp">
+            <div class="card__body">
+              <span class="card__badge card__badge--coming">Coming Soon</span>
+              <h3 class="card__title">Badminton Skills Camp</h3>
+              <p class="card__text">July 14–18 • 9:00am–1:00pm</p>
+              <p class="card__text">Ages 8–15 | 38 Portage Rd</p>
+              <div style="display:flex;align-items:center;justify-content:space-between;margin-top:12px;">
+                <span class="card__price">$50/day</span>
+                <a href="programs.html" class="btn btn--outline btn--sm">Notify Me</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Community -->
+      <div id="community" class="tab-content">
+        <div class="grid grid--3">
+          <div class="card">
+            <div class="card__body">
+              <span class="card__badge card__badge--open">Drop-in</span>
+              <h3 class="card__title">Open Basketball Session</h3>
+              <p class="card__text">Daily 10:00am–10:00pm • All ages welcome</p>
+              <p class="card__text">$8 entry per session | 44 Portage Rd</p>
+              <div style="margin-top:12px;">
+                <a href="shop.html" class="btn btn--primary btn--sm">Buy Entry Pass</a>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card__body">
+              <span class="card__badge card__badge--open">Drop-in</span>
+              <h3 class="card__title">Social Badminton</h3>
+              <p class="card__text">Mon–Fri Evenings • All levels</p>
+              <p class="card__text">$15–$23/hr per court | 38 Portage Rd</p>
+              <div style="margin-top:12px;">
+                <a href="venue-booking.html" class="btn btn--primary btn--sm">Book Court</a>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card__body">
+              <span class="card__badge card__badge--open">Weekly</span>
+              <h3 class="card__title">Active Stars — Schools</h3>
+              <p class="card__text">In-school delivery programme</p>
+              <p class="card__text">Partner with us — contact for details</p>
+              <div style="margin-top:12px;">
+                <a href="contact.html" class="btn btn--outline btn--sm">Enquire</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand">SYNERGY<span>.</span></div>
+          <p class="footer__desc">West Auckland's premier multi-sports centre.</p>
+          <p class="footer__desc"><i class="fas fa-map-marker-alt"></i> 44 Portage Road, New Lynn, Auckland<br><i class="fas fa-phone"></i> 09-392 0008<br><i class="fas fa-envelope"></i> info@synergysports.co.nz</p>
+        </div>
+        <div><h4>Quick Links</h4><a href="programs.html" class="footer__link">Programs</a><a href="venue-hire.html" class="footer__link">Venue Hire</a><a href="shop.html" class="footer__link">Shop</a><a href="contact.html" class="footer__link">Contact Us</a></div>
+        <div><h4>Programs</h4><a href="programs.html" class="footer__link">Afterschool Basketball</a><a href="programs.html" class="footer__link">Junior Badminton</a><a href="programs.html" class="footer__link">Volleyball Club</a><a href="programs.html" class="footer__link">Holiday Camps</a></div>
+        <div><h4>Opening Hours</h4><p class="footer__desc">Monday – Sunday<br>10:00am – 10:00pm</p><div class="footer__social" style="margin-top:12px;"><a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-youtube"></i></a></div></div>
+      </div>
+      <div class="footer__bottom"><span>&copy; 2026 Synergy Sports Hub. All rights reserved.</span><div style="display:flex;gap:16px;"><a href="#" class="footer__link">Terms</a><a href="#" class="footer__link">Privacy</a></div></div>
+    </div>
+  </footer>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
