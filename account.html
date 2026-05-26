@@ -189,5 +189,36 @@
     </div>
   </footer>
   <script src="assets/js/app.js"></script>
+  <script>
+    // Check login session
+    (function() {
+      const userData = sessionStorage.getItem('synergy_user');
+      if (!userData) {
+        window.location.href = 'login.html';
+        return;
+      }
+      const user = JSON.parse(userData);
+
+      // Update page with user info
+      document.querySelector('.page-hero p').textContent = `Welcome back, ${user.name.split(' ')[0]}!`;
+      document.querySelector('.avatar').textContent = user.initials;
+
+      // Update profile form
+      const nameFields = document.querySelectorAll('#profile input[type="text"]');
+      if (nameFields[0]) nameFields[0].value = user.name.split(' ')[0];
+      if (nameFields[1]) nameFields[1].value = user.name.split(' ')[1] || 'User';
+      const emailField = document.querySelector('#profile input[type="email"]');
+      if (emailField) emailField.value = user.email;
+      const phoneField = document.querySelector('#profile input[type="tel"]');
+      if (phoneField) phoneField.value = user.phone;
+    })();
+
+    // Logout handler
+    document.querySelector('a[href="login.html"].btn--ghost')?.addEventListener('click', function(e) {
+      e.preventDefault();
+      sessionStorage.removeItem('synergy_user');
+      window.location.href = 'login.html';
+    });
+  </script>
 </body>
 </html>
